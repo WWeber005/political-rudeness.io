@@ -1,0 +1,23 @@
+{
+  "title": "Post Properties Temporal Trends",
+  "dropdowns": [
+    {
+      "id": "political_only",
+      "label": "Political only",
+      "options": [
+        {
+          "label": "False",
+          "value": false
+        },
+        {
+          "label": "True",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "plots": {
+    "0": "post_properties_temporal_trends_0.html",
+    "1": "post_properties_temporal_trends_1.html"
+  }
+}

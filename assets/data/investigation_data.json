@@ -1,0 +1,6280 @@
+{
+  "overview": {
+    "total_hyperlinks": 818467,
+    "unique_subreddits": 66449,
+    "political_subreddits": 375,
+    "political_hyperlinks": 25944,
+    "political_share_pct": 3.17,
+    "eligible_total": 639320,
+    "eligible_political": 22191,
+    "eligible_non_political": 617129,
+    "eligible_political_share_pct": 3.47,
+    "balanced_cohort_subs": 56,
+    "balanced_cohort_total_subs": 1914,
+    "balanced_cohort_posts": 12019,
+    "balanced_cohort_share_pct": 54.2,
+    "rudeness_features": [
+      "LIWC_NEGEMO",
+      "LIWC_RELIG",
+      "LIWC_WE",
+      "LINK_SENTIMENT",
+      "LIWC_DEATH",
+      "LIWC_THEY",
+      "LIWC_DISSENT",
+      "AVG_WORD_LENGTH",
+      "LIWC_INCL",
+      "LIWC_EXCL"
+    ],
+    "rudeness_threshold": 0.45
+  },
+  "camps": [
+    {
+      "camp": "Pro Trump",
+      "n_subs": 85,
+      "top_subs": [
+        {
+          "name": "shitpoliticssays",
+          "count": 2191
+        },
+        {
+          "name": "shitguncontrollerssay",
+          "count": 392
+        },
+        {
+          "name": "uncensorednews",
+          "count": 369
+        },
+        {
+          "name": "progun",
+          "count": 250
+        },
+        {
+          "name": "republican",
+          "count": 223
+        },
+        {
+          "name": "stalkerwatch",
+          "count": 174
+        }
+      ],
+      "links_sent": 3572,
+      "links_received": 1302,
+      "links_total_involvement": 4767
+    },
+    {
+      "camp": "Pro Clinton",
+      "n_subs": 34,
+      "top_subs": [
+        {
+          "name": "enoughlibertarianspam",
+          "count": 2498
+        },
+        {
+          "name": "hillaryclinton",
+          "count": 616
+        },
+        {
+          "name": "enoughsandersspam",
+          "count": 517
+        },
+        {
+          "name": "democrats",
+          "count": 502
+        },
+        {
+          "name": "wisconsin",
+          "count": 265
+        },
+        {
+          "name": "progressive",
+          "count": 249
+        }
+      ],
+      "links_sent": 4157,
+      "links_received": 2050,
+      "links_total_involvement": 5857
+    },
+    {
+      "camp": "Pro Sanders",
+      "n_subs": 83,
+      "top_subs": [
+        {
+          "name": "political_revolution",
+          "count": 877
+        },
+        {
+          "name": "grassrootsselect",
+          "count": 238
+        },
+        {
+          "name": "samharris",
+          "count": 203
+        },
+        {
+          "name": "californiaforsanders",
+          "count": 122
+        },
+        {
+          "name": "newyorkforsanders",
+          "count": 118
+        },
+        {
+          "name": "washingtonforsanders",
+          "count": 90
+        }
+      ],
+      "links_sent": 1909,
+      "links_received": 1869,
+      "links_total_involvement": 3554
+    },
+    {
+      "camp": "Political Discussion (Left Leaning)",
+      "n_subs": 55,
+      "top_subs": [
+        {
+          "name": "truereddit",
+          "count": 1141
+        },
+        {
+          "name": "lostgeneration",
+          "count": 555
+        },
+        {
+          "name": "racism",
+          "count": 117
+        },
+        {
+          "name": "shitdenierssay",
+          "count": 86
+        },
+        {
+          "name": "uspolitics",
+          "count": 83
+        },
+        {
+          "name": "journalism",
+          "count": 79
+        }
+      ],
+      "links_sent": 951,
+      "links_received": 1773,
+      "links_total_involvement": 2712
+    },
+    {
+      "camp": "Third Party",
+      "n_subs": 29,
+      "top_subs": [
+        {
+          "name": "shitstatistssay",
+          "count": 4684
+        },
+        {
+          "name": "wikileaks",
+          "count": 479
+        },
+        {
+          "name": "capitalismvsocialism",
+          "count": 332
+        },
+        {
+          "name": "jillstein",
+          "count": 309
+        },
+        {
+          "name": "dncleaks",
+          "count": 304
+        },
+        {
+          "name": "garyjohnson",
+          "count": 301
+        }
+      ],
+      "links_sent": 5763,
+      "links_received": 1617,
+      "links_total_involvement": 7151
+    },
+    {
+      "camp": "Anti-Establishment",
+      "n_subs": 52,
+      "top_subs": [
+        {
+          "name": "studentloandefaulters",
+          "count": 135
+        },
+        {
+          "name": "occupywallstreet",
+          "count": 113
+        },
+        {
+          "name": "futuristparty",
+          "count": 93
+        },
+        {
+          "name": "freespeech",
+          "count": 90
+        },
+        {
+          "name": "anonymous",
+          "count": 83
+        },
+        {
+          "name": "libertarianmeme",
+          "count": 77
+        }
+      ],
+      "links_sent": 745,
+      "links_received": 503,
+      "links_total_involvement": 1233
+    },
+    {
+      "camp": "States",
+      "n_subs": 37,
+      "top_subs": [
+        {
+          "name": "california",
+          "count": 225
+        },
+        {
+          "name": "northcarolina",
+          "count": 137
+        },
+        {
+          "name": "oney",
+          "count": 128
+        },
+        {
+          "name": "florida",
+          "count": 111
+        },
+        {
+          "name": "pennsylvania",
+          "count": 107
+        },
+        {
+          "name": "ohio",
+          "count": 101
+        }
+      ],
+      "links_sent": 966,
+      "links_received": 936,
+      "links_total_involvement": 1896
+    }
+  ],
+  "monthly_activity": {
+    "Pro Trump": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 53,
+          "rel": 1.537
+        },
+        {
+          "month": "2014-02",
+          "count": 51,
+          "rel": 1.541
+        },
+        {
+          "month": "2014-03",
+          "count": 27,
+          "rel": 0.714
+        },
+        {
+          "month": "2014-04",
+          "count": 30,
+          "rel": 0.78
+        },
+        {
+          "month": "2014-05",
+          "count": 43,
+          "rel": 1.066
+        },
+        {
+          "month": "2014-06",
+          "count": 46,
+          "rel": 1.185
+        },
+        {
+          "month": "2014-07",
+          "count": 35,
+          "rel": 0.825
+        },
+        {
+          "month": "2014-08",
+          "count": 38,
+          "rel": 0.884
+        },
+        {
+          "month": "2014-09",
+          "count": 41,
+          "rel": 0.984
+        },
+        {
+          "month": "2014-10",
+          "count": 32,
+          "rel": 0.733
+        },
+        {
+          "month": "2014-11",
+          "count": 45,
+          "rel": 1.063
+        },
+        {
+          "month": "2014-12",
+          "count": 35,
+          "rel": 0.815
+        },
+        {
+          "month": "2015-01",
+          "count": 35,
+          "rel": 0.736
+        },
+        {
+          "month": "2015-02",
+          "count": 39,
+          "rel": 0.826
+        },
+        {
+          "month": "2015-03",
+          "count": 55,
+          "rel": 1.041
+        },
+        {
+          "month": "2015-04",
+          "count": 54,
+          "rel": 1.029
+        },
+        {
+          "month": "2015-05",
+          "count": 64,
+          "rel": 1.203
+        },
+        {
+          "month": "2015-06",
+          "count": 47,
+          "rel": 0.864
+        },
+        {
+          "month": "2015-07",
+          "count": 56,
+          "rel": 0.886
+        },
+        {
+          "month": "2015-08",
+          "count": 72,
+          "rel": 1.164
+        },
+        {
+          "month": "2015-09",
+          "count": 72,
+          "rel": 1.329
+        },
+        {
+          "month": "2015-10",
+          "count": 103,
+          "rel": 1.798
+        },
+        {
+          "month": "2015-11",
+          "count": 112,
+          "rel": 1.956
+        },
+        {
+          "month": "2015-12",
+          "count": 106,
+          "rel": 1.863
+        },
+        {
+          "month": "2016-01",
+          "count": 131,
+          "rel": 2.162
+        },
+        {
+          "month": "2016-02",
+          "count": 134,
+          "rel": 2.375
+        },
+        {
+          "month": "2016-03",
+          "count": 133,
+          "rel": 2.291
+        },
+        {
+          "month": "2016-04",
+          "count": 136,
+          "rel": 2.367
+        },
+        {
+          "month": "2016-05",
+          "count": 106,
+          "rel": 1.778
+        },
+        {
+          "month": "2016-06",
+          "count": 116,
+          "rel": 1.892
+        },
+        {
+          "month": "2016-07",
+          "count": 129,
+          "rel": 2.163
+        },
+        {
+          "month": "2016-08",
+          "count": 127,
+          "rel": 1.975
+        },
+        {
+          "month": "2016-09",
+          "count": 105,
+          "rel": 1.738
+        },
+        {
+          "month": "2016-10",
+          "count": 107,
+          "rel": 1.712
+        },
+        {
+          "month": "2016-11",
+          "count": 209,
+          "rel": 3.401
+        },
+        {
+          "month": "2016-12",
+          "count": 156,
+          "rel": 2.438
+        },
+        {
+          "month": "2017-01",
+          "count": 190,
+          "rel": 2.808
+        },
+        {
+          "month": "2017-02",
+          "count": 186,
+          "rel": 2.997
+        },
+        {
+          "month": "2017-03",
+          "count": 148,
+          "rel": 2.15
+        },
+        {
+          "month": "2017-04",
+          "count": 168,
+          "rel": 2.403
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 18,
+          "rel": 1.829
+        },
+        {
+          "month": "2014-02",
+          "count": 17,
+          "rel": 1.8
+        },
+        {
+          "month": "2014-03",
+          "count": 9,
+          "rel": 0.833
+        },
+        {
+          "month": "2014-04",
+          "count": 7,
+          "rel": 0.638
+        },
+        {
+          "month": "2014-05",
+          "count": 10,
+          "rel": 0.868
+        },
+        {
+          "month": "2014-06",
+          "count": 11,
+          "rel": 0.993
+        },
+        {
+          "month": "2014-07",
+          "count": 13,
+          "rel": 1.073
+        },
+        {
+          "month": "2014-08",
+          "count": 8,
+          "rel": 0.652
+        },
+        {
+          "month": "2014-09",
+          "count": 12,
+          "rel": 1.009
+        },
+        {
+          "month": "2014-10",
+          "count": 10,
+          "rel": 0.802
+        },
+        {
+          "month": "2014-11",
+          "count": 14,
+          "rel": 1.159
+        },
+        {
+          "month": "2014-12",
+          "count": 13,
+          "rel": 1.06
+        },
+        {
+          "month": "2015-01",
+          "count": 5,
+          "rel": 0.368
+        },
+        {
+          "month": "2015-02",
+          "count": 13,
+          "rel": 0.964
+        },
+        {
+          "month": "2015-03",
+          "count": 16,
+          "rel": 1.061
+        },
+        {
+          "month": "2015-04",
+          "count": 25,
+          "rel": 1.67
+        },
+        {
+          "month": "2015-05",
+          "count": 10,
+          "rel": 0.658
+        },
+        {
+          "month": "2015-06",
+          "count": 12,
+          "rel": 0.773
+        },
+        {
+          "month": "2015-07",
+          "count": 11,
+          "rel": 0.61
+        },
+        {
+          "month": "2015-08",
+          "count": 19,
+          "rel": 1.076
+        },
+        {
+          "month": "2015-09",
+          "count": 13,
+          "rel": 0.841
+        },
+        {
+          "month": "2015-10",
+          "count": 37,
+          "rel": 2.262
+        },
+        {
+          "month": "2015-11",
+          "count": 21,
+          "rel": 1.285
+        },
+        {
+          "month": "2015-12",
+          "count": 33,
+          "rel": 2.032
+        },
+        {
+          "month": "2016-01",
+          "count": 31,
+          "rel": 1.792
+        },
+        {
+          "month": "2016-02",
+          "count": 35,
+          "rel": 2.174
+        },
+        {
+          "month": "2016-03",
+          "count": 37,
+          "rel": 2.233
+        },
+        {
+          "month": "2016-04",
+          "count": 42,
+          "rel": 2.561
+        },
+        {
+          "month": "2016-05",
+          "count": 39,
+          "rel": 2.292
+        },
+        {
+          "month": "2016-06",
+          "count": 64,
+          "rel": 3.657
+        },
+        {
+          "month": "2016-07",
+          "count": 76,
+          "rel": 4.465
+        },
+        {
+          "month": "2016-08",
+          "count": 66,
+          "rel": 3.596
+        },
+        {
+          "month": "2016-09",
+          "count": 32,
+          "rel": 1.856
+        },
+        {
+          "month": "2016-10",
+          "count": 65,
+          "rel": 3.645
+        },
+        {
+          "month": "2016-11",
+          "count": 98,
+          "rel": 5.587
+        },
+        {
+          "month": "2016-12",
+          "count": 67,
+          "rel": 3.668
+        },
+        {
+          "month": "2017-01",
+          "count": 83,
+          "rel": 4.299
+        },
+        {
+          "month": "2017-02",
+          "count": 81,
+          "rel": 4.573
+        },
+        {
+          "month": "2017-03",
+          "count": 57,
+          "rel": 2.902
+        },
+        {
+          "month": "2017-04",
+          "count": 72,
+          "rel": 3.609
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 71,
+          "rel": 1.602
+        },
+        {
+          "month": "2014-02",
+          "count": 68,
+          "rel": 1.598
+        },
+        {
+          "month": "2014-03",
+          "count": 36,
+          "rel": 0.74
+        },
+        {
+          "month": "2014-04",
+          "count": 37,
+          "rel": 0.748
+        },
+        {
+          "month": "2014-05",
+          "count": 53,
+          "rel": 1.022
+        },
+        {
+          "month": "2014-06",
+          "count": 57,
+          "rel": 1.142
+        },
+        {
+          "month": "2014-07",
+          "count": 48,
+          "rel": 0.88
+        },
+        {
+          "month": "2014-08",
+          "count": 46,
+          "rel": 0.833
+        },
+        {
+          "month": "2014-09",
+          "count": 53,
+          "rel": 0.989
+        },
+        {
+          "month": "2014-10",
+          "count": 42,
+          "rel": 0.748
+        },
+        {
+          "month": "2014-11",
+          "count": 59,
+          "rel": 1.084
+        },
+        {
+          "month": "2014-12",
+          "count": 48,
+          "rel": 0.869
+        },
+        {
+          "month": "2015-01",
+          "count": 40,
+          "rel": 0.654
+        },
+        {
+          "month": "2015-02",
+          "count": 52,
+          "rel": 0.856
+        },
+        {
+          "month": "2015-03",
+          "count": 71,
+          "rel": 1.046
+        },
+        {
+          "month": "2015-04",
+          "count": 79,
+          "rel": 1.171
+        },
+        {
+          "month": "2015-05",
+          "count": 74,
+          "rel": 1.082
+        },
+        {
+          "month": "2015-06",
+          "count": 59,
+          "rel": 0.844
+        },
+        {
+          "month": "2015-07",
+          "count": 67,
+          "rel": 0.825
+        },
+        {
+          "month": "2015-08",
+          "count": 91,
+          "rel": 1.144
+        },
+        {
+          "month": "2015-09",
+          "count": 85,
+          "rel": 1.221
+        },
+        {
+          "month": "2015-10",
+          "count": 140,
+          "rel": 1.901
+        },
+        {
+          "month": "2015-11",
+          "count": 133,
+          "rel": 1.807
+        },
+        {
+          "month": "2015-12",
+          "count": 139,
+          "rel": 1.901
+        },
+        {
+          "month": "2016-01",
+          "count": 162,
+          "rel": 2.08
+        },
+        {
+          "month": "2016-02",
+          "count": 169,
+          "rel": 2.33
+        },
+        {
+          "month": "2016-03",
+          "count": 170,
+          "rel": 2.278
+        },
+        {
+          "month": "2016-04",
+          "count": 178,
+          "rel": 2.41
+        },
+        {
+          "month": "2016-05",
+          "count": 145,
+          "rel": 1.892
+        },
+        {
+          "month": "2016-06",
+          "count": 180,
+          "rel": 2.283
+        },
+        {
+          "month": "2016-07",
+          "count": 205,
+          "rel": 2.674
+        },
+        {
+          "month": "2016-08",
+          "count": 193,
+          "rel": 2.335
+        },
+        {
+          "month": "2016-09",
+          "count": 137,
+          "rel": 1.764
+        },
+        {
+          "month": "2016-10",
+          "count": 172,
+          "rel": 2.141
+        },
+        {
+          "month": "2016-11",
+          "count": 307,
+          "rel": 3.886
+        },
+        {
+          "month": "2016-12",
+          "count": 223,
+          "rel": 2.711
+        },
+        {
+          "month": "2017-01",
+          "count": 273,
+          "rel": 3.139
+        },
+        {
+          "month": "2017-02",
+          "count": 267,
+          "rel": 3.347
+        },
+        {
+          "month": "2017-03",
+          "count": 205,
+          "rel": 2.317
+        },
+        {
+          "month": "2017-04",
+          "count": 240,
+          "rel": 2.671
+        }
+      ]
+    },
+    "Pro Clinton": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 59,
+          "rel": 1.041
+        },
+        {
+          "month": "2014-02",
+          "count": 64,
+          "rel": 1.176
+        },
+        {
+          "month": "2014-03",
+          "count": 73,
+          "rel": 1.174
+        },
+        {
+          "month": "2014-04",
+          "count": 75,
+          "rel": 1.186
+        },
+        {
+          "month": "2014-05",
+          "count": 66,
+          "rel": 0.995
+        },
+        {
+          "month": "2014-06",
+          "count": 64,
+          "rel": 1.003
+        },
+        {
+          "month": "2014-07",
+          "count": 54,
+          "rel": 0.774
+        },
+        {
+          "month": "2014-08",
+          "count": 61,
+          "rel": 0.864
+        },
+        {
+          "month": "2014-09",
+          "count": 60,
+          "rel": 0.876
+        },
+        {
+          "month": "2014-10",
+          "count": 85,
+          "rel": 1.184
+        },
+        {
+          "month": "2014-11",
+          "count": 78,
+          "rel": 1.121
+        },
+        {
+          "month": "2014-12",
+          "count": 80,
+          "rel": 1.133
+        },
+        {
+          "month": "2015-01",
+          "count": 82,
+          "rel": 1.049
+        },
+        {
+          "month": "2015-02",
+          "count": 72,
+          "rel": 0.927
+        },
+        {
+          "month": "2015-03",
+          "count": 93,
+          "rel": 1.071
+        },
+        {
+          "month": "2015-04",
+          "count": 86,
+          "rel": 0.997
+        },
+        {
+          "month": "2015-05",
+          "count": 111,
+          "rel": 1.269
+        },
+        {
+          "month": "2015-06",
+          "count": 99,
+          "rel": 1.108
+        },
+        {
+          "month": "2015-07",
+          "count": 101,
+          "rel": 0.972
+        },
+        {
+          "month": "2015-08",
+          "count": 113,
+          "rel": 1.111
+        },
+        {
+          "month": "2015-09",
+          "count": 77,
+          "rel": 0.865
+        },
+        {
+          "month": "2015-10",
+          "count": 104,
+          "rel": 1.104
+        },
+        {
+          "month": "2015-11",
+          "count": 80,
+          "rel": 0.85
+        },
+        {
+          "month": "2015-12",
+          "count": 95,
+          "rel": 1.016
+        },
+        {
+          "month": "2016-01",
+          "count": 138,
+          "rel": 1.386
+        },
+        {
+          "month": "2016-02",
+          "count": 166,
+          "rel": 1.79
+        },
+        {
+          "month": "2016-03",
+          "count": 203,
+          "rel": 2.128
+        },
+        {
+          "month": "2016-04",
+          "count": 208,
+          "rel": 2.202
+        },
+        {
+          "month": "2016-05",
+          "count": 236,
+          "rel": 2.409
+        },
+        {
+          "month": "2016-06",
+          "count": 128,
+          "rel": 1.27
+        },
+        {
+          "month": "2016-07",
+          "count": 135,
+          "rel": 1.377
+        },
+        {
+          "month": "2016-08",
+          "count": 130,
+          "rel": 1.23
+        },
+        {
+          "month": "2016-09",
+          "count": 137,
+          "rel": 1.38
+        },
+        {
+          "month": "2016-10",
+          "count": 76,
+          "rel": 0.74
+        },
+        {
+          "month": "2016-11",
+          "count": 87,
+          "rel": 0.861
+        },
+        {
+          "month": "2016-12",
+          "count": 63,
+          "rel": 0.599
+        },
+        {
+          "month": "2017-01",
+          "count": 119,
+          "rel": 1.07
+        },
+        {
+          "month": "2017-02",
+          "count": 152,
+          "rel": 1.49
+        },
+        {
+          "month": "2017-03",
+          "count": 125,
+          "rel": 1.105
+        },
+        {
+          "month": "2017-04",
+          "count": 122,
+          "rel": 1.062
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 22,
+          "rel": 1.027
+        },
+        {
+          "month": "2014-02",
+          "count": 25,
+          "rel": 1.217
+        },
+        {
+          "month": "2014-03",
+          "count": 24,
+          "rel": 1.022
+        },
+        {
+          "month": "2014-04",
+          "count": 14,
+          "rel": 0.586
+        },
+        {
+          "month": "2014-05",
+          "count": 21,
+          "rel": 0.838
+        },
+        {
+          "month": "2014-06",
+          "count": 29,
+          "rel": 1.203
+        },
+        {
+          "month": "2014-07",
+          "count": 26,
+          "rel": 0.987
+        },
+        {
+          "month": "2014-08",
+          "count": 30,
+          "rel": 1.125
+        },
+        {
+          "month": "2014-09",
+          "count": 23,
+          "rel": 0.889
+        },
+        {
+          "month": "2014-10",
+          "count": 34,
+          "rel": 1.254
+        },
+        {
+          "month": "2014-11",
+          "count": 47,
+          "rel": 1.788
+        },
+        {
+          "month": "2014-12",
+          "count": 40,
+          "rel": 1.499
+        },
+        {
+          "month": "2015-01",
+          "count": 22,
+          "rel": 0.745
+        },
+        {
+          "month": "2015-02",
+          "count": 22,
+          "rel": 0.75
+        },
+        {
+          "month": "2015-03",
+          "count": 33,
+          "rel": 1.006
+        },
+        {
+          "month": "2015-04",
+          "count": 33,
+          "rel": 1.013
+        },
+        {
+          "month": "2015-05",
+          "count": 45,
+          "rel": 1.362
+        },
+        {
+          "month": "2015-06",
+          "count": 30,
+          "rel": 0.889
+        },
+        {
+          "month": "2015-07",
+          "count": 20,
+          "rel": 0.51
+        },
+        {
+          "month": "2015-08",
+          "count": 36,
+          "rel": 0.937
+        },
+        {
+          "month": "2015-09",
+          "count": 30,
+          "rel": 0.892
+        },
+        {
+          "month": "2015-10",
+          "count": 52,
+          "rel": 1.462
+        },
+        {
+          "month": "2015-11",
+          "count": 27,
+          "rel": 0.76
+        },
+        {
+          "month": "2015-12",
+          "count": 28,
+          "rel": 0.793
+        },
+        {
+          "month": "2016-01",
+          "count": 36,
+          "rel": 0.957
+        },
+        {
+          "month": "2016-02",
+          "count": 69,
+          "rel": 1.97
+        },
+        {
+          "month": "2016-03",
+          "count": 74,
+          "rel": 2.053
+        },
+        {
+          "month": "2016-04",
+          "count": 83,
+          "rel": 2.327
+        },
+        {
+          "month": "2016-05",
+          "count": 82,
+          "rel": 2.216
+        },
+        {
+          "month": "2016-06",
+          "count": 54,
+          "rel": 1.418
+        },
+        {
+          "month": "2016-07",
+          "count": 58,
+          "rel": 1.566
+        },
+        {
+          "month": "2016-08",
+          "count": 69,
+          "rel": 1.728
+        },
+        {
+          "month": "2016-09",
+          "count": 57,
+          "rel": 1.52
+        },
+        {
+          "month": "2016-10",
+          "count": 60,
+          "rel": 1.546
+        },
+        {
+          "month": "2016-11",
+          "count": 97,
+          "rel": 2.542
+        },
+        {
+          "month": "2016-12",
+          "count": 63,
+          "rel": 1.586
+        },
+        {
+          "month": "2017-01",
+          "count": 89,
+          "rel": 2.119
+        },
+        {
+          "month": "2017-02",
+          "count": 178,
+          "rel": 4.619
+        },
+        {
+          "month": "2017-03",
+          "count": 142,
+          "rel": 3.323
+        },
+        {
+          "month": "2017-04",
+          "count": 126,
+          "rel": 2.903
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 81,
+          "rel": 1.037
+        },
+        {
+          "month": "2014-02",
+          "count": 89,
+          "rel": 1.187
+        },
+        {
+          "month": "2014-03",
+          "count": 97,
+          "rel": 1.132
+        },
+        {
+          "month": "2014-04",
+          "count": 89,
+          "rel": 1.022
+        },
+        {
+          "month": "2014-05",
+          "count": 87,
+          "rel": 0.952
+        },
+        {
+          "month": "2014-06",
+          "count": 93,
+          "rel": 1.058
+        },
+        {
+          "month": "2014-07",
+          "count": 80,
+          "rel": 0.832
+        },
+        {
+          "month": "2014-08",
+          "count": 91,
+          "rel": 0.935
+        },
+        {
+          "month": "2014-09",
+          "count": 83,
+          "rel": 0.879
+        },
+        {
+          "month": "2014-10",
+          "count": 119,
+          "rel": 1.203
+        },
+        {
+          "month": "2014-11",
+          "count": 125,
+          "rel": 1.304
+        },
+        {
+          "month": "2014-12",
+          "count": 120,
+          "rel": 1.233
+        },
+        {
+          "month": "2015-01",
+          "count": 104,
+          "rel": 0.965
+        },
+        {
+          "month": "2015-02",
+          "count": 94,
+          "rel": 0.879
+        },
+        {
+          "month": "2015-03",
+          "count": 126,
+          "rel": 1.053
+        },
+        {
+          "month": "2015-04",
+          "count": 119,
+          "rel": 1.002
+        },
+        {
+          "month": "2015-05",
+          "count": 156,
+          "rel": 1.295
+        },
+        {
+          "month": "2015-06",
+          "count": 129,
+          "rel": 1.048
+        },
+        {
+          "month": "2015-07",
+          "count": 121,
+          "rel": 0.845
+        },
+        {
+          "month": "2015-08",
+          "count": 149,
+          "rel": 1.064
+        },
+        {
+          "month": "2015-09",
+          "count": 107,
+          "rel": 0.872
+        },
+        {
+          "month": "2015-10",
+          "count": 156,
+          "rel": 1.202
+        },
+        {
+          "month": "2015-11",
+          "count": 107,
+          "rel": 0.825
+        },
+        {
+          "month": "2015-12",
+          "count": 123,
+          "rel": 0.955
+        },
+        {
+          "month": "2016-01",
+          "count": 174,
+          "rel": 1.268
+        },
+        {
+          "month": "2016-02",
+          "count": 235,
+          "rel": 1.839
+        },
+        {
+          "month": "2016-03",
+          "count": 277,
+          "rel": 2.107
+        },
+        {
+          "month": "2016-04",
+          "count": 291,
+          "rel": 2.237
+        },
+        {
+          "month": "2016-05",
+          "count": 318,
+          "rel": 2.356
+        },
+        {
+          "month": "2016-06",
+          "count": 182,
+          "rel": 1.311
+        },
+        {
+          "month": "2016-07",
+          "count": 193,
+          "rel": 1.429
+        },
+        {
+          "month": "2016-08",
+          "count": 199,
+          "rel": 1.366
+        },
+        {
+          "month": "2016-09",
+          "count": 194,
+          "rel": 1.418
+        },
+        {
+          "month": "2016-10",
+          "count": 136,
+          "rel": 0.961
+        },
+        {
+          "month": "2016-11",
+          "count": 184,
+          "rel": 1.322
+        },
+        {
+          "month": "2016-12",
+          "count": 126,
+          "rel": 0.869
+        },
+        {
+          "month": "2017-01",
+          "count": 208,
+          "rel": 1.358
+        },
+        {
+          "month": "2017-02",
+          "count": 330,
+          "rel": 2.348
+        },
+        {
+          "month": "2017-03",
+          "count": 267,
+          "rel": 1.713
+        },
+        {
+          "month": "2017-04",
+          "count": 248,
+          "rel": 1.567
+        }
+      ]
+    },
+    "Pro Sanders": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 10,
+          "rel": 0.756
+        },
+        {
+          "month": "2014-02",
+          "count": 11,
+          "rel": 0.866
+        },
+        {
+          "month": "2014-03",
+          "count": 10,
+          "rel": 0.689
+        },
+        {
+          "month": "2014-04",
+          "count": 7,
+          "rel": 0.474
+        },
+        {
+          "month": "2014-05",
+          "count": 15,
+          "rel": 0.969
+        },
+        {
+          "month": "2014-06",
+          "count": 6,
+          "rel": 0.403
+        },
+        {
+          "month": "2014-07",
+          "count": 8,
+          "rel": 0.491
+        },
+        {
+          "month": "2014-08",
+          "count": 6,
+          "rel": 0.364
+        },
+        {
+          "month": "2014-09",
+          "count": 6,
+          "rel": 0.375
+        },
+        {
+          "month": "2014-10",
+          "count": 5,
+          "rel": 0.298
+        },
+        {
+          "month": "2014-11",
+          "count": 3,
+          "rel": 0.185
+        },
+        {
+          "month": "2014-12",
+          "count": 5,
+          "rel": 0.303
+        },
+        {
+          "month": "2015-01",
+          "count": 5,
+          "rel": 0.274
+        },
+        {
+          "month": "2015-02",
+          "count": 5,
+          "rel": 0.276
+        },
+        {
+          "month": "2015-03",
+          "count": 4,
+          "rel": 0.197
+        },
+        {
+          "month": "2015-04",
+          "count": 12,
+          "rel": 0.596
+        },
+        {
+          "month": "2015-05",
+          "count": 28,
+          "rel": 1.371
+        },
+        {
+          "month": "2015-06",
+          "count": 26,
+          "rel": 1.246
+        },
+        {
+          "month": "2015-07",
+          "count": 29,
+          "rel": 1.196
+        },
+        {
+          "month": "2015-08",
+          "count": 108,
+          "rel": 4.549
+        },
+        {
+          "month": "2015-09",
+          "count": 80,
+          "rel": 3.849
+        },
+        {
+          "month": "2015-10",
+          "count": 72,
+          "rel": 3.274
+        },
+        {
+          "month": "2015-11",
+          "count": 85,
+          "rel": 3.869
+        },
+        {
+          "month": "2015-12",
+          "count": 57,
+          "rel": 2.61
+        },
+        {
+          "month": "2016-01",
+          "count": 109,
+          "rel": 4.687
+        },
+        {
+          "month": "2016-02",
+          "count": 111,
+          "rel": 5.127
+        },
+        {
+          "month": "2016-03",
+          "count": 138,
+          "rel": 6.195
+        },
+        {
+          "month": "2016-04",
+          "count": 110,
+          "rel": 4.989
+        },
+        {
+          "month": "2016-05",
+          "count": 83,
+          "rel": 3.628
+        },
+        {
+          "month": "2016-06",
+          "count": 52,
+          "rel": 2.209
+        },
+        {
+          "month": "2016-07",
+          "count": 57,
+          "rel": 2.49
+        },
+        {
+          "month": "2016-08",
+          "count": 83,
+          "rel": 3.363
+        },
+        {
+          "month": "2016-09",
+          "count": 64,
+          "rel": 2.76
+        },
+        {
+          "month": "2016-10",
+          "count": 109,
+          "rel": 4.545
+        },
+        {
+          "month": "2016-11",
+          "count": 68,
+          "rel": 2.883
+        },
+        {
+          "month": "2016-12",
+          "count": 60,
+          "rel": 2.443
+        },
+        {
+          "month": "2017-01",
+          "count": 54,
+          "rel": 2.08
+        },
+        {
+          "month": "2017-02",
+          "count": 57,
+          "rel": 2.393
+        },
+        {
+          "month": "2017-03",
+          "count": 69,
+          "rel": 2.612
+        },
+        {
+          "month": "2017-04",
+          "count": 82,
+          "rel": 3.057
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 1,
+          "rel": 0.192
+        },
+        {
+          "month": "2014-02",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-03",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-04",
+          "count": 1,
+          "rel": 0.172
+        },
+        {
+          "month": "2014-05",
+          "count": 2,
+          "rel": 0.328
+        },
+        {
+          "month": "2014-06",
+          "count": 2,
+          "rel": 0.341
+        },
+        {
+          "month": "2014-07",
+          "count": 8,
+          "rel": 1.249
+        },
+        {
+          "month": "2014-08",
+          "count": 3,
+          "rel": 0.463
+        },
+        {
+          "month": "2014-09",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-10",
+          "count": 1,
+          "rel": 0.152
+        },
+        {
+          "month": "2014-11",
+          "count": 1,
+          "rel": 0.156
+        },
+        {
+          "month": "2014-12",
+          "count": 1,
+          "rel": 0.154
+        },
+        {
+          "month": "2015-01",
+          "count": 3,
+          "rel": 0.418
+        },
+        {
+          "month": "2015-02",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2015-03",
+          "count": 1,
+          "rel": 0.125
+        },
+        {
+          "month": "2015-04",
+          "count": 3,
+          "rel": 0.379
+        },
+        {
+          "month": "2015-05",
+          "count": 20,
+          "rel": 2.49
+        },
+        {
+          "month": "2015-06",
+          "count": 16,
+          "rel": 1.95
+        },
+        {
+          "month": "2015-07",
+          "count": 21,
+          "rel": 2.201
+        },
+        {
+          "month": "2015-08",
+          "count": 36,
+          "rel": 3.855
+        },
+        {
+          "month": "2015-09",
+          "count": 42,
+          "rel": 5.138
+        },
+        {
+          "month": "2015-10",
+          "count": 28,
+          "rel": 3.237
+        },
+        {
+          "month": "2015-11",
+          "count": 49,
+          "rel": 5.67
+        },
+        {
+          "month": "2015-12",
+          "count": 28,
+          "rel": 3.26
+        },
+        {
+          "month": "2016-01",
+          "count": 252,
+          "rel": 27.55
+        },
+        {
+          "month": "2016-02",
+          "count": 143,
+          "rel": 16.792
+        },
+        {
+          "month": "2016-03",
+          "count": 137,
+          "rel": 15.636
+        },
+        {
+          "month": "2016-04",
+          "count": 102,
+          "rel": 11.761
+        },
+        {
+          "month": "2016-05",
+          "count": 90,
+          "rel": 10.002
+        },
+        {
+          "month": "2016-06",
+          "count": 43,
+          "rel": 4.645
+        },
+        {
+          "month": "2016-07",
+          "count": 75,
+          "rel": 8.331
+        },
+        {
+          "month": "2016-08",
+          "count": 94,
+          "rel": 9.683
+        },
+        {
+          "month": "2016-09",
+          "count": 72,
+          "rel": 7.896
+        },
+        {
+          "month": "2016-10",
+          "count": 70,
+          "rel": 7.421
+        },
+        {
+          "month": "2016-11",
+          "count": 87,
+          "rel": 9.378
+        },
+        {
+          "month": "2016-12",
+          "count": 66,
+          "rel": 6.832
+        },
+        {
+          "month": "2017-01",
+          "count": 77,
+          "rel": 7.54
+        },
+        {
+          "month": "2017-02",
+          "count": 71,
+          "rel": 7.578
+        },
+        {
+          "month": "2017-03",
+          "count": 104,
+          "rel": 10.011
+        },
+        {
+          "month": "2017-04",
+          "count": 119,
+          "rel": 11.277
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 11,
+          "rel": 0.596
+        },
+        {
+          "month": "2014-02",
+          "count": 11,
+          "rel": 0.622
+        },
+        {
+          "month": "2014-03",
+          "count": 10,
+          "rel": 0.494
+        },
+        {
+          "month": "2014-04",
+          "count": 8,
+          "rel": 0.389
+        },
+        {
+          "month": "2014-05",
+          "count": 17,
+          "rel": 0.788
+        },
+        {
+          "month": "2014-06",
+          "count": 8,
+          "rel": 0.385
+        },
+        {
+          "month": "2014-07",
+          "count": 16,
+          "rel": 0.705
+        },
+        {
+          "month": "2014-08",
+          "count": 9,
+          "rel": 0.392
+        },
+        {
+          "month": "2014-09",
+          "count": 6,
+          "rel": 0.269
+        },
+        {
+          "month": "2014-10",
+          "count": 6,
+          "rel": 0.257
+        },
+        {
+          "month": "2014-11",
+          "count": 4,
+          "rel": 0.177
+        },
+        {
+          "month": "2014-12",
+          "count": 6,
+          "rel": 0.261
+        },
+        {
+          "month": "2015-01",
+          "count": 8,
+          "rel": 0.314
+        },
+        {
+          "month": "2015-02",
+          "count": 5,
+          "rel": 0.198
+        },
+        {
+          "month": "2015-03",
+          "count": 5,
+          "rel": 0.177
+        },
+        {
+          "month": "2015-04",
+          "count": 15,
+          "rel": 0.535
+        },
+        {
+          "month": "2015-05",
+          "count": 48,
+          "rel": 1.687
+        },
+        {
+          "month": "2015-06",
+          "count": 42,
+          "rel": 1.445
+        },
+        {
+          "month": "2015-07",
+          "count": 50,
+          "rel": 1.479
+        },
+        {
+          "month": "2015-08",
+          "count": 144,
+          "rel": 4.353
+        },
+        {
+          "month": "2015-09",
+          "count": 122,
+          "rel": 4.213
+        },
+        {
+          "month": "2015-10",
+          "count": 100,
+          "rel": 3.264
+        },
+        {
+          "month": "2015-11",
+          "count": 134,
+          "rel": 4.377
+        },
+        {
+          "month": "2015-12",
+          "count": 85,
+          "rel": 2.794
+        },
+        {
+          "month": "2016-01",
+          "count": 361,
+          "rel": 11.141
+        },
+        {
+          "month": "2016-02",
+          "count": 254,
+          "rel": 8.42
+        },
+        {
+          "month": "2016-03",
+          "count": 275,
+          "rel": 8.86
+        },
+        {
+          "month": "2016-04",
+          "count": 212,
+          "rel": 6.9
+        },
+        {
+          "month": "2016-05",
+          "count": 173,
+          "rel": 5.428
+        },
+        {
+          "month": "2016-06",
+          "count": 95,
+          "rel": 2.897
+        },
+        {
+          "month": "2016-07",
+          "count": 132,
+          "rel": 4.139
+        },
+        {
+          "month": "2016-08",
+          "count": 177,
+          "rel": 5.147
+        },
+        {
+          "month": "2016-09",
+          "count": 136,
+          "rel": 4.21
+        },
+        {
+          "month": "2016-10",
+          "count": 179,
+          "rel": 5.357
+        },
+        {
+          "month": "2016-11",
+          "count": 155,
+          "rel": 4.716
+        },
+        {
+          "month": "2016-12",
+          "count": 126,
+          "rel": 3.682
+        },
+        {
+          "month": "2017-01",
+          "count": 131,
+          "rel": 3.621
+        },
+        {
+          "month": "2017-02",
+          "count": 128,
+          "rel": 3.857
+        },
+        {
+          "month": "2017-03",
+          "count": 173,
+          "rel": 4.701
+        },
+        {
+          "month": "2017-04",
+          "count": 201,
+          "rel": 5.377
+        }
+      ]
+    },
+    "Political Discussion (Left Leaning)": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 19,
+          "rel": 1.298
+        },
+        {
+          "month": "2014-02",
+          "count": 13,
+          "rel": 0.925
+        },
+        {
+          "month": "2014-03",
+          "count": 18,
+          "rel": 1.12
+        },
+        {
+          "month": "2014-04",
+          "count": 14,
+          "rel": 0.857
+        },
+        {
+          "month": "2014-05",
+          "count": 15,
+          "rel": 0.875
+        },
+        {
+          "month": "2014-06",
+          "count": 14,
+          "rel": 0.849
+        },
+        {
+          "month": "2014-07",
+          "count": 18,
+          "rel": 0.999
+        },
+        {
+          "month": "2014-08",
+          "count": 17,
+          "rel": 0.932
+        },
+        {
+          "month": "2014-09",
+          "count": 24,
+          "rel": 1.356
+        },
+        {
+          "month": "2014-10",
+          "count": 20,
+          "rel": 1.079
+        },
+        {
+          "month": "2014-11",
+          "count": 19,
+          "rel": 1.057
+        },
+        {
+          "month": "2014-12",
+          "count": 17,
+          "rel": 0.932
+        },
+        {
+          "month": "2015-01",
+          "count": 26,
+          "rel": 1.287
+        },
+        {
+          "month": "2015-02",
+          "count": 16,
+          "rel": 0.798
+        },
+        {
+          "month": "2015-03",
+          "count": 19,
+          "rel": 0.847
+        },
+        {
+          "month": "2015-04",
+          "count": 15,
+          "rel": 0.673
+        },
+        {
+          "month": "2015-05",
+          "count": 21,
+          "rel": 0.929
+        },
+        {
+          "month": "2015-06",
+          "count": 23,
+          "rel": 0.996
+        },
+        {
+          "month": "2015-07",
+          "count": 25,
+          "rel": 0.932
+        },
+        {
+          "month": "2015-08",
+          "count": 33,
+          "rel": 1.256
+        },
+        {
+          "month": "2015-09",
+          "count": 35,
+          "rel": 1.522
+        },
+        {
+          "month": "2015-10",
+          "count": 36,
+          "rel": 1.48
+        },
+        {
+          "month": "2015-11",
+          "count": 26,
+          "rel": 1.07
+        },
+        {
+          "month": "2015-12",
+          "count": 26,
+          "rel": 1.076
+        },
+        {
+          "month": "2016-01",
+          "count": 30,
+          "rel": 1.166
+        },
+        {
+          "month": "2016-02",
+          "count": 32,
+          "rel": 1.336
+        },
+        {
+          "month": "2016-03",
+          "count": 19,
+          "rel": 0.771
+        },
+        {
+          "month": "2016-04",
+          "count": 28,
+          "rel": 1.148
+        },
+        {
+          "month": "2016-05",
+          "count": 26,
+          "rel": 1.027
+        },
+        {
+          "month": "2016-06",
+          "count": 19,
+          "rel": 0.73
+        },
+        {
+          "month": "2016-07",
+          "count": 23,
+          "rel": 0.908
+        },
+        {
+          "month": "2016-08",
+          "count": 44,
+          "rel": 1.611
+        },
+        {
+          "month": "2016-09",
+          "count": 30,
+          "rel": 1.17
+        },
+        {
+          "month": "2016-10",
+          "count": 32,
+          "rel": 1.206
+        },
+        {
+          "month": "2016-11",
+          "count": 31,
+          "rel": 1.188
+        },
+        {
+          "month": "2016-12",
+          "count": 25,
+          "rel": 0.92
+        },
+        {
+          "month": "2017-01",
+          "count": 30,
+          "rel": 1.044
+        },
+        {
+          "month": "2017-02",
+          "count": 27,
+          "rel": 1.025
+        },
+        {
+          "month": "2017-03",
+          "count": 21,
+          "rel": 0.719
+        },
+        {
+          "month": "2017-04",
+          "count": 25,
+          "rel": 0.842
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 45,
+          "rel": 1.476
+        },
+        {
+          "month": "2014-02",
+          "count": 44,
+          "rel": 1.504
+        },
+        {
+          "month": "2014-03",
+          "count": 28,
+          "rel": 0.837
+        },
+        {
+          "month": "2014-04",
+          "count": 48,
+          "rel": 1.412
+        },
+        {
+          "month": "2014-05",
+          "count": 50,
+          "rel": 1.402
+        },
+        {
+          "month": "2014-06",
+          "count": 48,
+          "rel": 1.399
+        },
+        {
+          "month": "2014-07",
+          "count": 43,
+          "rel": 1.146
+        },
+        {
+          "month": "2014-08",
+          "count": 44,
+          "rel": 1.159
+        },
+        {
+          "month": "2014-09",
+          "count": 26,
+          "rel": 0.706
+        },
+        {
+          "month": "2014-10",
+          "count": 42,
+          "rel": 1.088
+        },
+        {
+          "month": "2014-11",
+          "count": 38,
+          "rel": 1.015
+        },
+        {
+          "month": "2014-12",
+          "count": 35,
+          "rel": 0.922
+        },
+        {
+          "month": "2015-01",
+          "count": 31,
+          "rel": 0.737
+        },
+        {
+          "month": "2015-02",
+          "count": 42,
+          "rel": 1.006
+        },
+        {
+          "month": "2015-03",
+          "count": 48,
+          "rel": 1.028
+        },
+        {
+          "month": "2015-04",
+          "count": 43,
+          "rel": 0.927
+        },
+        {
+          "month": "2015-05",
+          "count": 34,
+          "rel": 0.723
+        },
+        {
+          "month": "2015-06",
+          "count": 29,
+          "rel": 0.603
+        },
+        {
+          "month": "2015-07",
+          "count": 57,
+          "rel": 1.02
+        },
+        {
+          "month": "2015-08",
+          "count": 47,
+          "rel": 0.86
+        },
+        {
+          "month": "2015-09",
+          "count": 49,
+          "rel": 1.024
+        },
+        {
+          "month": "2015-10",
+          "count": 51,
+          "rel": 1.007
+        },
+        {
+          "month": "2015-11",
+          "count": 41,
+          "rel": 0.81
+        },
+        {
+          "month": "2015-12",
+          "count": 53,
+          "rel": 1.054
+        },
+        {
+          "month": "2016-01",
+          "count": 43,
+          "rel": 0.803
+        },
+        {
+          "month": "2016-02",
+          "count": 34,
+          "rel": 0.682
+        },
+        {
+          "month": "2016-03",
+          "count": 30,
+          "rel": 0.585
+        },
+        {
+          "month": "2016-04",
+          "count": 67,
+          "rel": 1.319
+        },
+        {
+          "month": "2016-05",
+          "count": 46,
+          "rel": 0.873
+        },
+        {
+          "month": "2016-06",
+          "count": 69,
+          "rel": 1.273
+        },
+        {
+          "month": "2016-07",
+          "count": 37,
+          "rel": 0.702
+        },
+        {
+          "month": "2016-08",
+          "count": 52,
+          "rel": 0.915
+        },
+        {
+          "month": "2016-09",
+          "count": 56,
+          "rel": 1.049
+        },
+        {
+          "month": "2016-10",
+          "count": 39,
+          "rel": 0.706
+        },
+        {
+          "month": "2016-11",
+          "count": 43,
+          "rel": 0.792
+        },
+        {
+          "month": "2016-12",
+          "count": 62,
+          "rel": 1.096
+        },
+        {
+          "month": "2017-01",
+          "count": 57,
+          "rel": 0.953
+        },
+        {
+          "month": "2017-02",
+          "count": 31,
+          "rel": 0.565
+        },
+        {
+          "month": "2017-03",
+          "count": 35,
+          "rel": 0.575
+        },
+        {
+          "month": "2017-04",
+          "count": 56,
+          "rel": 0.906
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 64,
+          "rel": 1.418
+        },
+        {
+          "month": "2014-02",
+          "count": 57,
+          "rel": 1.316
+        },
+        {
+          "month": "2014-03",
+          "count": 46,
+          "rel": 0.929
+        },
+        {
+          "month": "2014-04",
+          "count": 62,
+          "rel": 1.232
+        },
+        {
+          "month": "2014-05",
+          "count": 65,
+          "rel": 1.231
+        },
+        {
+          "month": "2014-06",
+          "count": 62,
+          "rel": 1.221
+        },
+        {
+          "month": "2014-07",
+          "count": 61,
+          "rel": 1.098
+        },
+        {
+          "month": "2014-08",
+          "count": 61,
+          "rel": 1.085
+        },
+        {
+          "month": "2014-09",
+          "count": 50,
+          "rel": 0.917
+        },
+        {
+          "month": "2014-10",
+          "count": 62,
+          "rel": 1.085
+        },
+        {
+          "month": "2014-11",
+          "count": 57,
+          "rel": 1.029
+        },
+        {
+          "month": "2014-12",
+          "count": 52,
+          "rel": 0.925
+        },
+        {
+          "month": "2015-01",
+          "count": 57,
+          "rel": 0.916
+        },
+        {
+          "month": "2015-02",
+          "count": 58,
+          "rel": 0.938
+        },
+        {
+          "month": "2015-03",
+          "count": 67,
+          "rel": 0.969
+        },
+        {
+          "month": "2015-04",
+          "count": 58,
+          "rel": 0.845
+        },
+        {
+          "month": "2015-05",
+          "count": 55,
+          "rel": 0.79
+        },
+        {
+          "month": "2015-06",
+          "count": 52,
+          "rel": 0.731
+        },
+        {
+          "month": "2015-07",
+          "count": 82,
+          "rel": 0.991
+        },
+        {
+          "month": "2015-08",
+          "count": 80,
+          "rel": 0.988
+        },
+        {
+          "month": "2015-09",
+          "count": 84,
+          "rel": 1.185
+        },
+        {
+          "month": "2015-10",
+          "count": 87,
+          "rel": 1.16
+        },
+        {
+          "month": "2015-11",
+          "count": 67,
+          "rel": 0.894
+        },
+        {
+          "month": "2015-12",
+          "count": 79,
+          "rel": 1.061
+        },
+        {
+          "month": "2016-01",
+          "count": 73,
+          "rel": 0.921
+        },
+        {
+          "month": "2016-02",
+          "count": 66,
+          "rel": 0.894
+        },
+        {
+          "month": "2016-03",
+          "count": 49,
+          "rel": 0.645
+        },
+        {
+          "month": "2016-04",
+          "count": 95,
+          "rel": 1.264
+        },
+        {
+          "month": "2016-05",
+          "count": 72,
+          "rel": 0.923
+        },
+        {
+          "month": "2016-06",
+          "count": 88,
+          "rel": 1.097
+        },
+        {
+          "month": "2016-07",
+          "count": 60,
+          "rel": 0.769
+        },
+        {
+          "month": "2016-08",
+          "count": 96,
+          "rel": 1.141
+        },
+        {
+          "month": "2016-09",
+          "count": 86,
+          "rel": 1.088
+        },
+        {
+          "month": "2016-10",
+          "count": 71,
+          "rel": 0.868
+        },
+        {
+          "month": "2016-11",
+          "count": 74,
+          "rel": 0.92
+        },
+        {
+          "month": "2016-12",
+          "count": 87,
+          "rel": 1.039
+        },
+        {
+          "month": "2017-01",
+          "count": 87,
+          "rel": 0.983
+        },
+        {
+          "month": "2017-02",
+          "count": 58,
+          "rel": 0.714
+        },
+        {
+          "month": "2017-03",
+          "count": 56,
+          "rel": 0.622
+        },
+        {
+          "month": "2017-04",
+          "count": 81,
+          "rel": 0.886
+        }
+      ]
+    },
+    "Third Party": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 111,
+          "rel": 1.375
+        },
+        {
+          "month": "2014-02",
+          "count": 110,
+          "rel": 1.42
+        },
+        {
+          "month": "2014-03",
+          "count": 79,
+          "rel": 0.892
+        },
+        {
+          "month": "2014-04",
+          "count": 111,
+          "rel": 1.233
+        },
+        {
+          "month": "2014-05",
+          "count": 101,
+          "rel": 1.069
+        },
+        {
+          "month": "2014-06",
+          "count": 105,
+          "rel": 1.156
+        },
+        {
+          "month": "2014-07",
+          "count": 126,
+          "rel": 1.268
+        },
+        {
+          "month": "2014-08",
+          "count": 120,
+          "rel": 1.193
+        },
+        {
+          "month": "2014-09",
+          "count": 92,
+          "rel": 0.943
+        },
+        {
+          "month": "2014-10",
+          "count": 101,
+          "rel": 0.988
+        },
+        {
+          "month": "2014-11",
+          "count": 85,
+          "rel": 0.858
+        },
+        {
+          "month": "2014-12",
+          "count": 117,
+          "rel": 1.163
+        },
+        {
+          "month": "2015-01",
+          "count": 83,
+          "rel": 0.745
+        },
+        {
+          "month": "2015-02",
+          "count": 107,
+          "rel": 0.968
+        },
+        {
+          "month": "2015-03",
+          "count": 129,
+          "rel": 1.043
+        },
+        {
+          "month": "2015-04",
+          "count": 130,
+          "rel": 1.058
+        },
+        {
+          "month": "2015-05",
+          "count": 125,
+          "rel": 1.003
+        },
+        {
+          "month": "2015-06",
+          "count": 95,
+          "rel": 0.746
+        },
+        {
+          "month": "2015-07",
+          "count": 123,
+          "rel": 0.831
+        },
+        {
+          "month": "2015-08",
+          "count": 162,
+          "rel": 1.119
+        },
+        {
+          "month": "2015-09",
+          "count": 134,
+          "rel": 1.057
+        },
+        {
+          "month": "2015-10",
+          "count": 117,
+          "rel": 0.872
+        },
+        {
+          "month": "2015-11",
+          "count": 115,
+          "rel": 0.858
+        },
+        {
+          "month": "2015-12",
+          "count": 139,
+          "rel": 1.044
+        },
+        {
+          "month": "2016-01",
+          "count": 146,
+          "rel": 1.029
+        },
+        {
+          "month": "2016-02",
+          "count": 127,
+          "rel": 0.962
+        },
+        {
+          "month": "2016-03",
+          "count": 136,
+          "rel": 1.001
+        },
+        {
+          "month": "2016-04",
+          "count": 122,
+          "rel": 0.907
+        },
+        {
+          "month": "2016-05",
+          "count": 161,
+          "rel": 1.154
+        },
+        {
+          "month": "2016-06",
+          "count": 128,
+          "rel": 0.892
+        },
+        {
+          "month": "2016-07",
+          "count": 157,
+          "rel": 1.125
+        },
+        {
+          "month": "2016-08",
+          "count": 264,
+          "rel": 1.754
+        },
+        {
+          "month": "2016-09",
+          "count": 272,
+          "rel": 1.923
+        },
+        {
+          "month": "2016-10",
+          "count": 341,
+          "rel": 2.331
+        },
+        {
+          "month": "2016-11",
+          "count": 315,
+          "rel": 2.189
+        },
+        {
+          "month": "2016-12",
+          "count": 167,
+          "rel": 1.115
+        },
+        {
+          "month": "2017-01",
+          "count": 184,
+          "rel": 1.162
+        },
+        {
+          "month": "2017-02",
+          "count": 139,
+          "rel": 0.957
+        },
+        {
+          "month": "2017-03",
+          "count": 197,
+          "rel": 1.223
+        },
+        {
+          "month": "2017-04",
+          "count": 190,
+          "rel": 1.161
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 7,
+          "rel": 1.324
+        },
+        {
+          "month": "2014-02",
+          "count": 5,
+          "rel": 0.986
+        },
+        {
+          "month": "2014-03",
+          "count": 7,
+          "rel": 1.207
+        },
+        {
+          "month": "2014-04",
+          "count": 6,
+          "rel": 1.018
+        },
+        {
+          "month": "2014-05",
+          "count": 11,
+          "rel": 1.779
+        },
+        {
+          "month": "2014-06",
+          "count": 4,
+          "rel": 0.672
+        },
+        {
+          "month": "2014-07",
+          "count": 7,
+          "rel": 1.076
+        },
+        {
+          "month": "2014-08",
+          "count": 5,
+          "rel": 0.759
+        },
+        {
+          "month": "2014-09",
+          "count": 3,
+          "rel": 0.47
+        },
+        {
+          "month": "2014-10",
+          "count": 8,
+          "rel": 1.195
+        },
+        {
+          "month": "2014-11",
+          "count": 2,
+          "rel": 0.308
+        },
+        {
+          "month": "2014-12",
+          "count": 4,
+          "rel": 0.607
+        },
+        {
+          "month": "2015-01",
+          "count": 5,
+          "rel": 0.686
+        },
+        {
+          "month": "2015-02",
+          "count": 14,
+          "rel": 1.934
+        },
+        {
+          "month": "2015-03",
+          "count": 1,
+          "rel": 0.124
+        },
+        {
+          "month": "2015-04",
+          "count": 9,
+          "rel": 1.119
+        },
+        {
+          "month": "2015-05",
+          "count": 10,
+          "rel": 1.226
+        },
+        {
+          "month": "2015-06",
+          "count": 12,
+          "rel": 1.44
+        },
+        {
+          "month": "2015-07",
+          "count": 11,
+          "rel": 1.136
+        },
+        {
+          "month": "2015-08",
+          "count": 15,
+          "rel": 1.582
+        },
+        {
+          "month": "2015-09",
+          "count": 11,
+          "rel": 1.325
+        },
+        {
+          "month": "2015-10",
+          "count": 9,
+          "rel": 1.025
+        },
+        {
+          "month": "2015-11",
+          "count": 12,
+          "rel": 1.368
+        },
+        {
+          "month": "2015-12",
+          "count": 9,
+          "rel": 1.032
+        },
+        {
+          "month": "2016-01",
+          "count": 7,
+          "rel": 0.754
+        },
+        {
+          "month": "2016-02",
+          "count": 22,
+          "rel": 2.545
+        },
+        {
+          "month": "2016-03",
+          "count": 40,
+          "rel": 4.497
+        },
+        {
+          "month": "2016-04",
+          "count": 24,
+          "rel": 2.726
+        },
+        {
+          "month": "2016-05",
+          "count": 28,
+          "rel": 3.065
+        },
+        {
+          "month": "2016-06",
+          "count": 40,
+          "rel": 4.256
+        },
+        {
+          "month": "2016-07",
+          "count": 86,
+          "rel": 9.41
+        },
+        {
+          "month": "2016-08",
+          "count": 137,
+          "rel": 13.901
+        },
+        {
+          "month": "2016-09",
+          "count": 164,
+          "rel": 17.715
+        },
+        {
+          "month": "2016-10",
+          "count": 308,
+          "rel": 32.162
+        },
+        {
+          "month": "2016-11",
+          "count": 216,
+          "rel": 22.933
+        },
+        {
+          "month": "2016-12",
+          "count": 92,
+          "rel": 9.381
+        },
+        {
+          "month": "2017-01",
+          "count": 72,
+          "rel": 6.944
+        },
+        {
+          "month": "2017-02",
+          "count": 57,
+          "rel": 5.993
+        },
+        {
+          "month": "2017-03",
+          "count": 69,
+          "rel": 6.542
+        },
+        {
+          "month": "2017-04",
+          "count": 68,
+          "rel": 6.348
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 118,
+          "rel": 1.372
+        },
+        {
+          "month": "2014-02",
+          "count": 115,
+          "rel": 1.393
+        },
+        {
+          "month": "2014-03",
+          "count": 86,
+          "rel": 0.911
+        },
+        {
+          "month": "2014-04",
+          "count": 117,
+          "rel": 1.22
+        },
+        {
+          "month": "2014-05",
+          "count": 112,
+          "rel": 1.113
+        },
+        {
+          "month": "2014-06",
+          "count": 109,
+          "rel": 1.126
+        },
+        {
+          "month": "2014-07",
+          "count": 133,
+          "rel": 1.256
+        },
+        {
+          "month": "2014-08",
+          "count": 125,
+          "rel": 1.166
+        },
+        {
+          "month": "2014-09",
+          "count": 95,
+          "rel": 0.914
+        },
+        {
+          "month": "2014-10",
+          "count": 109,
+          "rel": 1.001
+        },
+        {
+          "month": "2014-11",
+          "count": 87,
+          "rel": 0.824
+        },
+        {
+          "month": "2014-12",
+          "count": 121,
+          "rel": 1.129
+        },
+        {
+          "month": "2015-01",
+          "count": 88,
+          "rel": 0.742
+        },
+        {
+          "month": "2015-02",
+          "count": 121,
+          "rel": 1.027
+        },
+        {
+          "month": "2015-03",
+          "count": 130,
+          "rel": 0.987
+        },
+        {
+          "month": "2015-04",
+          "count": 139,
+          "rel": 1.062
+        },
+        {
+          "month": "2015-05",
+          "count": 135,
+          "rel": 1.017
+        },
+        {
+          "month": "2015-06",
+          "count": 107,
+          "rel": 0.789
+        },
+        {
+          "month": "2015-07",
+          "count": 134,
+          "rel": 0.85
+        },
+        {
+          "month": "2015-08",
+          "count": 177,
+          "rel": 1.147
+        },
+        {
+          "month": "2015-09",
+          "count": 145,
+          "rel": 1.073
+        },
+        {
+          "month": "2015-10",
+          "count": 126,
+          "rel": 0.882
+        },
+        {
+          "month": "2015-11",
+          "count": 127,
+          "rel": 0.889
+        },
+        {
+          "month": "2015-12",
+          "count": 148,
+          "rel": 1.043
+        },
+        {
+          "month": "2016-01",
+          "count": 153,
+          "rel": 1.012
+        },
+        {
+          "month": "2016-02",
+          "count": 149,
+          "rel": 1.059
+        },
+        {
+          "month": "2016-03",
+          "count": 176,
+          "rel": 1.216
+        },
+        {
+          "month": "2016-04",
+          "count": 146,
+          "rel": 1.019
+        },
+        {
+          "month": "2016-05",
+          "count": 189,
+          "rel": 1.271
+        },
+        {
+          "month": "2016-06",
+          "count": 168,
+          "rel": 1.098
+        },
+        {
+          "month": "2016-07",
+          "count": 243,
+          "rel": 1.634
+        },
+        {
+          "month": "2016-08",
+          "count": 401,
+          "rel": 2.5
+        },
+        {
+          "month": "2016-09",
+          "count": 436,
+          "rel": 2.894
+        },
+        {
+          "month": "2016-10",
+          "count": 649,
+          "rel": 4.164
+        },
+        {
+          "month": "2016-11",
+          "count": 531,
+          "rel": 3.464
+        },
+        {
+          "month": "2016-12",
+          "count": 259,
+          "rel": 1.623
+        },
+        {
+          "month": "2017-01",
+          "count": 256,
+          "rel": 1.517
+        },
+        {
+          "month": "2017-02",
+          "count": 196,
+          "rel": 1.266
+        },
+        {
+          "month": "2017-03",
+          "count": 266,
+          "rel": 1.55
+        },
+        {
+          "month": "2017-04",
+          "count": 258,
+          "rel": 1.48
+        }
+      ]
+    },
+    "Anti-Establishment": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 19,
+          "rel": 1.619
+        },
+        {
+          "month": "2014-02",
+          "count": 11,
+          "rel": 0.977
+        },
+        {
+          "month": "2014-03",
+          "count": 12,
+          "rel": 0.932
+        },
+        {
+          "month": "2014-04",
+          "count": 21,
+          "rel": 1.604
+        },
+        {
+          "month": "2014-05",
+          "count": 27,
+          "rel": 1.966
+        },
+        {
+          "month": "2014-06",
+          "count": 13,
+          "rel": 0.984
+        },
+        {
+          "month": "2014-07",
+          "count": 10,
+          "rel": 0.692
+        },
+        {
+          "month": "2014-08",
+          "count": 14,
+          "rel": 0.957
+        },
+        {
+          "month": "2014-09",
+          "count": 14,
+          "rel": 0.987
+        },
+        {
+          "month": "2014-10",
+          "count": 10,
+          "rel": 0.673
+        },
+        {
+          "month": "2014-11",
+          "count": 21,
+          "rel": 1.457
+        },
+        {
+          "month": "2014-12",
+          "count": 14,
+          "rel": 0.957
+        },
+        {
+          "month": "2015-01",
+          "count": 19,
+          "rel": 1.173
+        },
+        {
+          "month": "2015-02",
+          "count": 13,
+          "rel": 0.809
+        },
+        {
+          "month": "2015-03",
+          "count": 16,
+          "rel": 0.89
+        },
+        {
+          "month": "2015-04",
+          "count": 14,
+          "rel": 0.784
+        },
+        {
+          "month": "2015-05",
+          "count": 18,
+          "rel": 0.994
+        },
+        {
+          "month": "2015-06",
+          "count": 12,
+          "rel": 0.649
+        },
+        {
+          "month": "2015-07",
+          "count": 12,
+          "rel": 0.558
+        },
+        {
+          "month": "2015-08",
+          "count": 21,
+          "rel": 0.998
+        },
+        {
+          "month": "2015-09",
+          "count": 28,
+          "rel": 1.519
+        },
+        {
+          "month": "2015-10",
+          "count": 16,
+          "rel": 0.82
+        },
+        {
+          "month": "2015-11",
+          "count": 16,
+          "rel": 0.821
+        },
+        {
+          "month": "2015-12",
+          "count": 12,
+          "rel": 0.62
+        },
+        {
+          "month": "2016-01",
+          "count": 28,
+          "rel": 1.358
+        },
+        {
+          "month": "2016-02",
+          "count": 27,
+          "rel": 1.406
+        },
+        {
+          "month": "2016-03",
+          "count": 19,
+          "rel": 0.962
+        },
+        {
+          "month": "2016-04",
+          "count": 17,
+          "rel": 0.869
+        },
+        {
+          "month": "2016-05",
+          "count": 16,
+          "rel": 0.789
+        },
+        {
+          "month": "2016-06",
+          "count": 23,
+          "rel": 1.102
+        },
+        {
+          "month": "2016-07",
+          "count": 16,
+          "rel": 0.788
+        },
+        {
+          "month": "2016-08",
+          "count": 26,
+          "rel": 1.188
+        },
+        {
+          "month": "2016-09",
+          "count": 18,
+          "rel": 0.876
+        },
+        {
+          "month": "2016-10",
+          "count": 24,
+          "rel": 1.129
+        },
+        {
+          "month": "2016-11",
+          "count": 28,
+          "rel": 1.339
+        },
+        {
+          "month": "2016-12",
+          "count": 20,
+          "rel": 0.918
+        },
+        {
+          "month": "2017-01",
+          "count": 27,
+          "rel": 1.173
+        },
+        {
+          "month": "2017-02",
+          "count": 23,
+          "rel": 1.089
+        },
+        {
+          "month": "2017-03",
+          "count": 19,
+          "rel": 0.811
+        },
+        {
+          "month": "2017-04",
+          "count": 31,
+          "rel": 1.303
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 4,
+          "rel": 0.447
+        },
+        {
+          "month": "2014-02",
+          "count": 17,
+          "rel": 1.979
+        },
+        {
+          "month": "2014-03",
+          "count": 7,
+          "rel": 0.713
+        },
+        {
+          "month": "2014-04",
+          "count": 8,
+          "rel": 0.801
+        },
+        {
+          "month": "2014-05",
+          "count": 30,
+          "rel": 2.864
+        },
+        {
+          "month": "2014-06",
+          "count": 23,
+          "rel": 2.283
+        },
+        {
+          "month": "2014-07",
+          "count": 16,
+          "rel": 1.452
+        },
+        {
+          "month": "2014-08",
+          "count": 9,
+          "rel": 0.807
+        },
+        {
+          "month": "2014-09",
+          "count": 5,
+          "rel": 0.462
+        },
+        {
+          "month": "2014-10",
+          "count": 2,
+          "rel": 0.176
+        },
+        {
+          "month": "2014-11",
+          "count": 10,
+          "rel": 0.91
+        },
+        {
+          "month": "2014-12",
+          "count": 13,
+          "rel": 1.166
+        },
+        {
+          "month": "2015-01",
+          "count": 9,
+          "rel": 0.729
+        },
+        {
+          "month": "2015-02",
+          "count": 11,
+          "rel": 0.897
+        },
+        {
+          "month": "2015-03",
+          "count": 9,
+          "rel": 0.656
+        },
+        {
+          "month": "2015-04",
+          "count": 10,
+          "rel": 0.734
+        },
+        {
+          "month": "2015-05",
+          "count": 6,
+          "rel": 0.434
+        },
+        {
+          "month": "2015-06",
+          "count": 14,
+          "rel": 0.992
+        },
+        {
+          "month": "2015-07",
+          "count": 6,
+          "rel": 0.366
+        },
+        {
+          "month": "2015-08",
+          "count": 18,
+          "rel": 1.121
+        },
+        {
+          "month": "2015-09",
+          "count": 13,
+          "rel": 0.925
+        },
+        {
+          "month": "2015-10",
+          "count": 31,
+          "rel": 2.084
+        },
+        {
+          "month": "2015-11",
+          "count": 15,
+          "rel": 1.009
+        },
+        {
+          "month": "2015-12",
+          "count": 10,
+          "rel": 0.677
+        },
+        {
+          "month": "2016-01",
+          "count": 20,
+          "rel": 1.272
+        },
+        {
+          "month": "2016-02",
+          "count": 16,
+          "rel": 1.093
+        },
+        {
+          "month": "2016-03",
+          "count": 28,
+          "rel": 1.859
+        },
+        {
+          "month": "2016-04",
+          "count": 7,
+          "rel": 0.469
+        },
+        {
+          "month": "2016-05",
+          "count": 7,
+          "rel": 0.452
+        },
+        {
+          "month": "2016-06",
+          "count": 7,
+          "rel": 0.44
+        },
+        {
+          "month": "2016-07",
+          "count": 13,
+          "rel": 0.84
+        },
+        {
+          "month": "2016-08",
+          "count": 14,
+          "rel": 0.839
+        },
+        {
+          "month": "2016-09",
+          "count": 6,
+          "rel": 0.383
+        },
+        {
+          "month": "2016-10",
+          "count": 15,
+          "rel": 0.925
+        },
+        {
+          "month": "2016-11",
+          "count": 7,
+          "rel": 0.439
+        },
+        {
+          "month": "2016-12",
+          "count": 11,
+          "rel": 0.662
+        },
+        {
+          "month": "2017-01",
+          "count": 12,
+          "rel": 0.683
+        },
+        {
+          "month": "2017-02",
+          "count": 9,
+          "rel": 0.559
+        },
+        {
+          "month": "2017-03",
+          "count": 20,
+          "rel": 1.12
+        },
+        {
+          "month": "2017-04",
+          "count": 15,
+          "rel": 0.827
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 23,
+          "rel": 1.112
+        },
+        {
+          "month": "2014-02",
+          "count": 28,
+          "rel": 1.41
+        },
+        {
+          "month": "2014-03",
+          "count": 19,
+          "rel": 0.837
+        },
+        {
+          "month": "2014-04",
+          "count": 29,
+          "rel": 1.257
+        },
+        {
+          "month": "2014-05",
+          "count": 57,
+          "rel": 2.355
+        },
+        {
+          "month": "2014-06",
+          "count": 36,
+          "rel": 1.546
+        },
+        {
+          "month": "2014-07",
+          "count": 26,
+          "rel": 1.021
+        },
+        {
+          "month": "2014-08",
+          "count": 23,
+          "rel": 0.892
+        },
+        {
+          "month": "2014-09",
+          "count": 19,
+          "rel": 0.76
+        },
+        {
+          "month": "2014-10",
+          "count": 12,
+          "rel": 0.458
+        },
+        {
+          "month": "2014-11",
+          "count": 31,
+          "rel": 1.221
+        },
+        {
+          "month": "2014-12",
+          "count": 27,
+          "rel": 1.048
+        },
+        {
+          "month": "2015-01",
+          "count": 28,
+          "rel": 0.981
+        },
+        {
+          "month": "2015-02",
+          "count": 24,
+          "rel": 0.847
+        },
+        {
+          "month": "2015-03",
+          "count": 25,
+          "rel": 0.789
+        },
+        {
+          "month": "2015-04",
+          "count": 24,
+          "rel": 0.763
+        },
+        {
+          "month": "2015-05",
+          "count": 24,
+          "rel": 0.752
+        },
+        {
+          "month": "2015-06",
+          "count": 26,
+          "rel": 0.797
+        },
+        {
+          "month": "2015-07",
+          "count": 18,
+          "rel": 0.475
+        },
+        {
+          "month": "2015-08",
+          "count": 39,
+          "rel": 1.051
+        },
+        {
+          "month": "2015-09",
+          "count": 41,
+          "rel": 1.262
+        },
+        {
+          "month": "2015-10",
+          "count": 47,
+          "rel": 1.367
+        },
+        {
+          "month": "2015-11",
+          "count": 31,
+          "rel": 0.903
+        },
+        {
+          "month": "2015-12",
+          "count": 22,
+          "rel": 0.645
+        },
+        {
+          "month": "2016-01",
+          "count": 48,
+          "rel": 1.321
+        },
+        {
+          "month": "2016-02",
+          "count": 43,
+          "rel": 1.271
+        },
+        {
+          "month": "2016-03",
+          "count": 47,
+          "rel": 1.35
+        },
+        {
+          "month": "2016-04",
+          "count": 24,
+          "rel": 0.696
+        },
+        {
+          "month": "2016-05",
+          "count": 23,
+          "rel": 0.643
+        },
+        {
+          "month": "2016-06",
+          "count": 30,
+          "rel": 0.816
+        },
+        {
+          "month": "2016-07",
+          "count": 29,
+          "rel": 0.811
+        },
+        {
+          "month": "2016-08",
+          "count": 40,
+          "rel": 1.037
+        },
+        {
+          "month": "2016-09",
+          "count": 24,
+          "rel": 0.662
+        },
+        {
+          "month": "2016-10",
+          "count": 39,
+          "rel": 1.04
+        },
+        {
+          "month": "2016-11",
+          "count": 35,
+          "rel": 0.949
+        },
+        {
+          "month": "2016-12",
+          "count": 31,
+          "rel": 0.808
+        },
+        {
+          "month": "2017-01",
+          "count": 39,
+          "rel": 0.961
+        },
+        {
+          "month": "2017-02",
+          "count": 32,
+          "rel": 0.86
+        },
+        {
+          "month": "2017-03",
+          "count": 39,
+          "rel": 0.945
+        },
+        {
+          "month": "2017-04",
+          "count": 46,
+          "rel": 1.097
+        }
+      ]
+    },
+    "States": {
+      "src": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 20,
+          "rel": 1.254
+        },
+        {
+          "month": "2014-02",
+          "count": 15,
+          "rel": 0.98
+        },
+        {
+          "month": "2014-03",
+          "count": 20,
+          "rel": 1.143
+        },
+        {
+          "month": "2014-04",
+          "count": 21,
+          "rel": 1.18
+        },
+        {
+          "month": "2014-05",
+          "count": 24,
+          "rel": 1.286
+        },
+        {
+          "month": "2014-06",
+          "count": 23,
+          "rel": 1.281
+        },
+        {
+          "month": "2014-07",
+          "count": 26,
+          "rel": 1.324
+        },
+        {
+          "month": "2014-08",
+          "count": 28,
+          "rel": 1.409
+        },
+        {
+          "month": "2014-09",
+          "count": 22,
+          "rel": 1.141
+        },
+        {
+          "month": "2014-10",
+          "count": 24,
+          "rel": 1.188
+        },
+        {
+          "month": "2014-11",
+          "count": 21,
+          "rel": 1.072
+        },
+        {
+          "month": "2014-12",
+          "count": 17,
+          "rel": 0.855
+        },
+        {
+          "month": "2015-01",
+          "count": 16,
+          "rel": 0.727
+        },
+        {
+          "month": "2015-02",
+          "count": 14,
+          "rel": 0.641
+        },
+        {
+          "month": "2015-03",
+          "count": 20,
+          "rel": 0.818
+        },
+        {
+          "month": "2015-04",
+          "count": 23,
+          "rel": 0.948
+        },
+        {
+          "month": "2015-05",
+          "count": 23,
+          "rel": 0.934
+        },
+        {
+          "month": "2015-06",
+          "count": 24,
+          "rel": 0.954
+        },
+        {
+          "month": "2015-07",
+          "count": 27,
+          "rel": 0.924
+        },
+        {
+          "month": "2015-08",
+          "count": 38,
+          "rel": 1.328
+        },
+        {
+          "month": "2015-09",
+          "count": 30,
+          "rel": 1.198
+        },
+        {
+          "month": "2015-10",
+          "count": 11,
+          "rel": 0.415
+        },
+        {
+          "month": "2015-11",
+          "count": 18,
+          "rel": 0.68
+        },
+        {
+          "month": "2015-12",
+          "count": 18,
+          "rel": 0.684
+        },
+        {
+          "month": "2016-01",
+          "count": 27,
+          "rel": 0.963
+        },
+        {
+          "month": "2016-02",
+          "count": 35,
+          "rel": 1.341
+        },
+        {
+          "month": "2016-03",
+          "count": 23,
+          "rel": 0.857
+        },
+        {
+          "month": "2016-04",
+          "count": 25,
+          "rel": 0.941
+        },
+        {
+          "month": "2016-05",
+          "count": 22,
+          "rel": 0.798
+        },
+        {
+          "month": "2016-06",
+          "count": 27,
+          "rel": 0.952
+        },
+        {
+          "month": "2016-07",
+          "count": 23,
+          "rel": 0.834
+        },
+        {
+          "month": "2016-08",
+          "count": 22,
+          "rel": 0.74
+        },
+        {
+          "month": "2016-09",
+          "count": 19,
+          "rel": 0.68
+        },
+        {
+          "month": "2016-10",
+          "count": 36,
+          "rel": 1.245
+        },
+        {
+          "month": "2016-11",
+          "count": 41,
+          "rel": 1.442
+        },
+        {
+          "month": "2016-12",
+          "count": 14,
+          "rel": 0.473
+        },
+        {
+          "month": "2017-01",
+          "count": 31,
+          "rel": 0.991
+        },
+        {
+          "month": "2017-02",
+          "count": 31,
+          "rel": 1.08
+        },
+        {
+          "month": "2017-03",
+          "count": 41,
+          "rel": 1.288
+        },
+        {
+          "month": "2017-04",
+          "count": 26,
+          "rel": 0.804
+        }
+      ],
+      "tar": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 18,
+          "rel": 1.256
+        },
+        {
+          "month": "2014-02",
+          "count": 13,
+          "rel": 0.945
+        },
+        {
+          "month": "2014-03",
+          "count": 10,
+          "rel": 0.636
+        },
+        {
+          "month": "2014-04",
+          "count": 24,
+          "rel": 1.501
+        },
+        {
+          "month": "2014-05",
+          "count": 24,
+          "rel": 1.431
+        },
+        {
+          "month": "2014-06",
+          "count": 13,
+          "rel": 0.806
+        },
+        {
+          "month": "2014-07",
+          "count": 19,
+          "rel": 1.077
+        },
+        {
+          "month": "2014-08",
+          "count": 45,
+          "rel": 2.52
+        },
+        {
+          "month": "2014-09",
+          "count": 10,
+          "rel": 0.577
+        },
+        {
+          "month": "2014-10",
+          "count": 28,
+          "rel": 1.542
+        },
+        {
+          "month": "2014-11",
+          "count": 29,
+          "rel": 1.648
+        },
+        {
+          "month": "2014-12",
+          "count": 20,
+          "rel": 1.12
+        },
+        {
+          "month": "2015-01",
+          "count": 15,
+          "rel": 0.758
+        },
+        {
+          "month": "2015-02",
+          "count": 23,
+          "rel": 1.171
+        },
+        {
+          "month": "2015-03",
+          "count": 22,
+          "rel": 1.002
+        },
+        {
+          "month": "2015-04",
+          "count": 22,
+          "rel": 1.009
+        },
+        {
+          "month": "2015-05",
+          "count": 13,
+          "rel": 0.588
+        },
+        {
+          "month": "2015-06",
+          "count": 21,
+          "rel": 0.929
+        },
+        {
+          "month": "2015-07",
+          "count": 18,
+          "rel": 0.685
+        },
+        {
+          "month": "2015-08",
+          "count": 13,
+          "rel": 0.506
+        },
+        {
+          "month": "2015-09",
+          "count": 14,
+          "rel": 0.622
+        },
+        {
+          "month": "2015-10",
+          "count": 16,
+          "rel": 0.672
+        },
+        {
+          "month": "2015-11",
+          "count": 8,
+          "rel": 0.336
+        },
+        {
+          "month": "2015-12",
+          "count": 17,
+          "rel": 0.719
+        },
+        {
+          "month": "2016-01",
+          "count": 32,
+          "rel": 1.27
+        },
+        {
+          "month": "2016-02",
+          "count": 18,
+          "rel": 0.768
+        },
+        {
+          "month": "2016-03",
+          "count": 36,
+          "rel": 1.492
+        },
+        {
+          "month": "2016-04",
+          "count": 50,
+          "rel": 2.094
+        },
+        {
+          "month": "2016-05",
+          "count": 18,
+          "rel": 0.726
+        },
+        {
+          "month": "2016-06",
+          "count": 15,
+          "rel": 0.588
+        },
+        {
+          "month": "2016-07",
+          "count": 24,
+          "rel": 0.968
+        },
+        {
+          "month": "2016-08",
+          "count": 19,
+          "rel": 0.711
+        },
+        {
+          "month": "2016-09",
+          "count": 18,
+          "rel": 0.717
+        },
+        {
+          "month": "2016-10",
+          "count": 28,
+          "rel": 1.078
+        },
+        {
+          "month": "2016-11",
+          "count": 42,
+          "rel": 1.644
+        },
+        {
+          "month": "2016-12",
+          "count": 27,
+          "rel": 1.015
+        },
+        {
+          "month": "2017-01",
+          "count": 34,
+          "rel": 1.209
+        },
+        {
+          "month": "2017-02",
+          "count": 62,
+          "rel": 2.403
+        },
+        {
+          "month": "2017-03",
+          "count": 32,
+          "rel": 1.119
+        },
+        {
+          "month": "2017-04",
+          "count": 26,
+          "rel": 0.895
+        }
+      ],
+      "tot": [
+        {
+          "month": "2013-12",
+          "count": 0,
+          "rel": 0.0
+        },
+        {
+          "month": "2014-01",
+          "count": 38,
+          "rel": 1.255
+        },
+        {
+          "month": "2014-02",
+          "count": 28,
+          "rel": 0.963
+        },
+        {
+          "month": "2014-03",
+          "count": 30,
+          "rel": 0.903
+        },
+        {
+          "month": "2014-04",
+          "count": 45,
+          "rel": 1.332
+        },
+        {
+          "month": "2014-05",
+          "count": 48,
+          "rel": 1.354
+        },
+        {
+          "month": "2014-06",
+          "count": 36,
+          "rel": 1.056
+        },
+        {
+          "month": "2014-07",
+          "count": 45,
+          "rel": 1.207
+        },
+        {
+          "month": "2014-08",
+          "count": 73,
+          "rel": 1.935
+        },
+        {
+          "month": "2014-09",
+          "count": 32,
+          "rel": 0.874
+        },
+        {
+          "month": "2014-10",
+          "count": 52,
+          "rel": 1.356
+        },
+        {
+          "month": "2014-11",
+          "count": 50,
+          "rel": 1.345
+        },
+        {
+          "month": "2014-12",
+          "count": 37,
+          "rel": 0.981
+        },
+        {
+          "month": "2015-01",
+          "count": 31,
+          "rel": 0.742
+        },
+        {
+          "month": "2015-02",
+          "count": 37,
+          "rel": 0.892
+        },
+        {
+          "month": "2015-03",
+          "count": 42,
+          "rel": 0.905
+        },
+        {
+          "month": "2015-04",
+          "count": 45,
+          "rel": 0.977
+        },
+        {
+          "month": "2015-05",
+          "count": 36,
+          "rel": 0.77
+        },
+        {
+          "month": "2015-06",
+          "count": 45,
+          "rel": 0.942
+        },
+        {
+          "month": "2015-07",
+          "count": 45,
+          "rel": 0.811
+        },
+        {
+          "month": "2015-08",
+          "count": 51,
+          "rel": 0.939
+        },
+        {
+          "month": "2015-09",
+          "count": 44,
+          "rel": 0.925
+        },
+        {
+          "month": "2015-10",
+          "count": 27,
+          "rel": 0.537
+        },
+        {
+          "month": "2015-11",
+          "count": 26,
+          "rel": 0.517
+        },
+        {
+          "month": "2015-12",
+          "count": 35,
+          "rel": 0.7
+        },
+        {
+          "month": "2016-01",
+          "count": 59,
+          "rel": 1.109
+        },
+        {
+          "month": "2016-02",
+          "count": 53,
+          "rel": 1.07
+        },
+        {
+          "month": "2016-03",
+          "count": 59,
+          "rel": 1.157
+        },
+        {
+          "month": "2016-04",
+          "count": 75,
+          "rel": 1.486
+        },
+        {
+          "month": "2016-05",
+          "count": 40,
+          "rel": 0.764
+        },
+        {
+          "month": "2016-06",
+          "count": 42,
+          "rel": 0.78
+        },
+        {
+          "month": "2016-07",
+          "count": 47,
+          "rel": 0.897
+        },
+        {
+          "month": "2016-08",
+          "count": 41,
+          "rel": 0.726
+        },
+        {
+          "month": "2016-09",
+          "count": 37,
+          "rel": 0.697
+        },
+        {
+          "month": "2016-10",
+          "count": 64,
+          "rel": 1.166
+        },
+        {
+          "month": "2016-11",
+          "count": 83,
+          "rel": 1.538
+        },
+        {
+          "month": "2016-12",
+          "count": 41,
+          "rel": 0.73
+        },
+        {
+          "month": "2017-01",
+          "count": 65,
+          "rel": 1.094
+        },
+        {
+          "month": "2017-02",
+          "count": 93,
+          "rel": 1.706
+        },
+        {
+          "month": "2017-03",
+          "count": 73,
+          "rel": 1.208
+        },
+        {
+          "month": "2017-04",
+          "count": 52,
+          "rel": 0.847
+        }
+      ]
+    }
+  },
+  "camp_linguistics": {
+    "Pro Trump": {
+      "n": 3180,
+      "neg_link_rate": 18.84,
+      "rude_rate": 57.48,
+      "rudeness_mean": 0.5771,
+      "comp_mean": -0.0732,
+      "neg_sent_mean": 0.1171,
+      "LIWC_WE_mean": 0.626,
+      "LIWC_WE_nz": 15.82,
+      "LIWC_THEY_mean": 0.894,
+      "LIWC_THEY_nz": 20.13,
+      "LIWC_INCL_mean": 2.791,
+      "LIWC_INCL_nz": 50.06,
+      "LIWC_EXCL_mean": 1.82,
+      "LIWC_EXCL_nz": 37.23,
+      "LIWC_SWEAR_mean": 0.442,
+      "LIWC_SWEAR_nz": 10.94,
+      "LIWC_ANGER_mean": 1.569,
+      "LIWC_ANGER_nz": 31.54,
+      "LIWC_NEGEMO_mean": 2.73,
+      "LIWC_NEGEMO_nz": 46.86,
+      "LIWC_DISSENT_mean": 0.25,
+      "LIWC_DISSENT_nz": 7.99,
+      "LIWC_ANX_mean": 0.303,
+      "LIWC_ANX_nz": 8.96,
+      "LIWC_RELIG_mean": 0.45,
+      "LIWC_RELIG_nz": 10.44
+    },
+    "Pro Clinton": {
+      "n": 3471,
+      "neg_link_rate": 19.62,
+      "rude_rate": 52.49,
+      "rudeness_mean": 0.5515,
+      "comp_mean": 0.0046,
+      "neg_sent_mean": 0.1021,
+      "LIWC_WE_mean": 0.49,
+      "LIWC_WE_nz": 12.36,
+      "LIWC_THEY_mean": 0.759,
+      "LIWC_THEY_nz": 17.69,
+      "LIWC_INCL_mean": 2.603,
+      "LIWC_INCL_nz": 46.18,
+      "LIWC_EXCL_mean": 1.431,
+      "LIWC_EXCL_nz": 29.3,
+      "LIWC_SWEAR_mean": 0.3,
+      "LIWC_SWEAR_nz": 7.32,
+      "LIWC_ANGER_mean": 1.283,
+      "LIWC_ANGER_nz": 26.74,
+      "LIWC_NEGEMO_mean": 2.38,
+      "LIWC_NEGEMO_nz": 42.32,
+      "LIWC_DISSENT_mean": 0.261,
+      "LIWC_DISSENT_nz": 7.69,
+      "LIWC_ANX_mean": 0.208,
+      "LIWC_ANX_nz": 6.37,
+      "LIWC_RELIG_mean": 0.27,
+      "LIWC_RELIG_nz": 6.54
+    },
+    "Pro Sanders": {
+      "n": 1698,
+      "neg_link_rate": 3.0,
+      "rude_rate": 39.22,
+      "rudeness_mean": 0.4589,
+      "comp_mean": 0.2644,
+      "neg_sent_mean": 0.0395,
+      "LIWC_WE_mean": 0.89,
+      "LIWC_WE_nz": 28.86,
+      "LIWC_THEY_mean": 0.338,
+      "LIWC_THEY_nz": 18.08,
+      "LIWC_INCL_mean": 2.933,
+      "LIWC_INCL_nz": 56.71,
+      "LIWC_EXCL_mean": 1.148,
+      "LIWC_EXCL_nz": 34.22,
+      "LIWC_SWEAR_mean": 0.041,
+      "LIWC_SWEAR_nz": 2.59,
+      "LIWC_ANGER_mean": 0.407,
+      "LIWC_ANGER_nz": 13.19,
+      "LIWC_NEGEMO_mean": 0.869,
+      "LIWC_NEGEMO_nz": 26.91,
+      "LIWC_DISSENT_mean": 0.14,
+      "LIWC_DISSENT_nz": 6.83,
+      "LIWC_ANX_mean": 0.092,
+      "LIWC_ANX_nz": 8.13,
+      "LIWC_RELIG_mean": 0.106,
+      "LIWC_RELIG_nz": 5.06
+    },
+    "Political Discussion (Left Leaning)": {
+      "n": 830,
+      "neg_link_rate": 11.45,
+      "rude_rate": 47.59,
+      "rudeness_mean": 0.5155,
+      "comp_mean": 0.0068,
+      "neg_sent_mean": 0.0871,
+      "LIWC_WE_mean": 0.684,
+      "LIWC_WE_nz": 20.96,
+      "LIWC_THEY_mean": 0.531,
+      "LIWC_THEY_nz": 19.28,
+      "LIWC_INCL_mean": 2.951,
+      "LIWC_INCL_nz": 54.82,
+      "LIWC_EXCL_mean": 1.108,
+      "LIWC_EXCL_nz": 31.08,
+      "LIWC_SWEAR_mean": 0.118,
+      "LIWC_SWEAR_nz": 4.58,
+      "LIWC_ANGER_mean": 0.932,
+      "LIWC_ANGER_nz": 24.1,
+      "LIWC_NEGEMO_mean": 1.902,
+      "LIWC_NEGEMO_nz": 37.71,
+      "LIWC_DISSENT_mean": 0.161,
+      "LIWC_DISSENT_nz": 7.47,
+      "LIWC_ANX_mean": 0.213,
+      "LIWC_ANX_nz": 9.04,
+      "LIWC_RELIG_mean": 0.188,
+      "LIWC_RELIG_nz": 7.11
+    },
+    "Third Party": {
+      "n": 4732,
+      "neg_link_rate": 19.65,
+      "rude_rate": 55.64,
+      "rudeness_mean": 0.5712,
+      "comp_mean": 0.0023,
+      "neg_sent_mean": 0.1028,
+      "LIWC_WE_mean": 0.739,
+      "LIWC_WE_nz": 15.28,
+      "LIWC_THEY_mean": 0.891,
+      "LIWC_THEY_nz": 18.47,
+      "LIWC_INCL_mean": 2.712,
+      "LIWC_INCL_nz": 46.43,
+      "LIWC_EXCL_mean": 1.855,
+      "LIWC_EXCL_nz": 34.47,
+      "LIWC_SWEAR_mean": 0.356,
+      "LIWC_SWEAR_nz": 7.8,
+      "LIWC_ANGER_mean": 1.311,
+      "LIWC_ANGER_nz": 25.57,
+      "LIWC_NEGEMO_mean": 2.36,
+      "LIWC_NEGEMO_nz": 39.05,
+      "LIWC_DISSENT_mean": 0.281,
+      "LIWC_DISSENT_nz": 7.29,
+      "LIWC_ANX_mean": 0.199,
+      "LIWC_ANX_nz": 5.68,
+      "LIWC_RELIG_mean": 0.25,
+      "LIWC_RELIG_nz": 5.9
+    },
+    "Anti-Establishment": {
+      "n": 626,
+      "neg_link_rate": 8.79,
+      "rude_rate": 50.64,
+      "rudeness_mean": 0.5143,
+      "comp_mean": 0.0288,
+      "neg_sent_mean": 0.085,
+      "LIWC_WE_mean": 0.806,
+      "LIWC_WE_nz": 25.24,
+      "LIWC_THEY_mean": 0.518,
+      "LIWC_THEY_nz": 20.29,
+      "LIWC_INCL_mean": 2.962,
+      "LIWC_INCL_nz": 52.4,
+      "LIWC_EXCL_mean": 1.294,
+      "LIWC_EXCL_nz": 36.74,
+      "LIWC_SWEAR_mean": 0.112,
+      "LIWC_SWEAR_nz": 3.83,
+      "LIWC_ANGER_mean": 0.869,
+      "LIWC_ANGER_nz": 25.08,
+      "LIWC_NEGEMO_mean": 1.671,
+      "LIWC_NEGEMO_nz": 39.3,
+      "LIWC_DISSENT_mean": 0.151,
+      "LIWC_DISSENT_nz": 8.63,
+      "LIWC_ANX_mean": 0.186,
+      "LIWC_ANX_nz": 10.38,
+      "LIWC_RELIG_mean": 0.266,
+      "LIWC_RELIG_nz": 9.9
+    },
+    "States": {
+      "n": 831,
+      "neg_link_rate": 4.69,
+      "rude_rate": 36.58,
+      "rudeness_mean": 0.4443,
+      "comp_mean": 0.1641,
+      "neg_sent_mean": 0.0619,
+      "LIWC_WE_mean": 0.625,
+      "LIWC_WE_nz": 19.01,
+      "LIWC_THEY_mean": 0.366,
+      "LIWC_THEY_nz": 12.88,
+      "LIWC_INCL_mean": 2.543,
+      "LIWC_INCL_nz": 49.1,
+      "LIWC_EXCL_mean": 1.022,
+      "LIWC_EXCL_nz": 29.36,
+      "LIWC_SWEAR_mean": 0.067,
+      "LIWC_SWEAR_nz": 2.53,
+      "LIWC_ANGER_mean": 0.688,
+      "LIWC_ANGER_nz": 17.33,
+      "LIWC_NEGEMO_mean": 1.368,
+      "LIWC_NEGEMO_nz": 30.32,
+      "LIWC_DISSENT_mean": 0.1,
+      "LIWC_DISSENT_nz": 6.02,
+      "LIWC_ANX_mean": 0.148,
+      "LIWC_ANX_nz": 5.66,
+      "LIWC_RELIG_mean": 0.086,
+      "LIWC_RELIG_nz": 3.49
+    }
+  },
+  "source_vs_target": [
+    {
+      "camp": "Pro Trump",
+      "src_n": 3180,
+      "src_rudeness": 0.5771,
+      "src_rude_rate": 57.48,
+      "src_neg_link_rate": 18.84,
+      "src_comp_mean": -0.0732,
+      "tar_n": 1099,
+      "tar_rudeness": 0.582,
+      "tar_rude_rate": 59.33,
+      "tar_neg_link_rate": 21.47,
+      "tar_comp_mean": -0.0829,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 994,
+          "src_rude_rate": 56.2,
+          "src_neg_link": 19.7,
+          "tar_n": 256,
+          "tar_rude_rate": 58.2,
+          "tar_neg_link": 23.0
+        },
+        "Early Campaign": {
+          "src_n": 847,
+          "src_rude_rate": 56.1,
+          "src_neg_link": 18.9,
+          "tar_n": 274,
+          "tar_rude_rate": 59.1,
+          "tar_neg_link": 21.2
+        },
+        "Election Approach": {
+          "src_n": 411,
+          "src_rude_rate": 60.6,
+          "src_neg_link": 22.1,
+          "tar_n": 198,
+          "tar_rude_rate": 59.6,
+          "tar_neg_link": 23.7
+        },
+        "Immediate Post": {
+          "src_n": 490,
+          "src_rude_rate": 56.7,
+          "src_neg_link": 15.3,
+          "tar_n": 212,
+          "tar_rude_rate": 59.9,
+          "tar_neg_link": 17.5
+        },
+        "Later Post": {
+          "src_n": 438,
+          "src_rude_rate": 61.0,
+          "src_neg_link": 17.6,
+          "tar_n": 159,
+          "tar_rude_rate": 60.4,
+          "tar_neg_link": 22.0
+        }
+      }
+    },
+    {
+      "camp": "Pro Clinton",
+      "src_n": 3471,
+      "src_rudeness": 0.5515,
+      "src_rude_rate": 52.49,
+      "src_neg_link_rate": 19.62,
+      "src_comp_mean": 0.0046,
+      "tar_n": 1730,
+      "tar_rudeness": 0.5491,
+      "tar_rude_rate": 53.47,
+      "tar_neg_link_rate": 18.21,
+      "tar_comp_mean": -0.0257,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 1507,
+          "src_rude_rate": 54.5,
+          "src_neg_link": 21.0,
+          "tar_n": 567,
+          "tar_rude_rate": 56.6,
+          "tar_neg_link": 20.6
+        },
+        "Early Campaign": {
+          "src_n": 1043,
+          "src_rude_rate": 49.7,
+          "src_neg_link": 19.0,
+          "tar_n": 381,
+          "tar_rude_rate": 53.3,
+          "tar_neg_link": 18.4
+        },
+        "Election Approach": {
+          "src_n": 379,
+          "src_rude_rate": 53.3,
+          "src_neg_link": 21.9,
+          "tar_n": 207,
+          "tar_rude_rate": 55.6,
+          "tar_neg_link": 17.9
+        },
+        "Immediate Post": {
+          "src_n": 218,
+          "src_rude_rate": 57.8,
+          "src_neg_link": 14.2,
+          "tar_n": 217,
+          "tar_rude_rate": 57.6,
+          "tar_neg_link": 23.0
+        },
+        "Later Post": {
+          "src_n": 324,
+          "src_rude_rate": 47.5,
+          "src_neg_link": 16.4,
+          "tar_n": 358,
+          "tar_rude_rate": 45.0,
+          "tar_neg_link": 11.5
+        }
+      }
+    },
+    {
+      "camp": "Pro Sanders",
+      "src_n": 1698,
+      "src_rudeness": 0.4589,
+      "src_rude_rate": 39.22,
+      "src_neg_link_rate": 3.0,
+      "src_comp_mean": 0.2644,
+      "tar_n": 1698,
+      "tar_rudeness": 0.4456,
+      "tar_rude_rate": 32.92,
+      "tar_neg_link_rate": 4.3,
+      "tar_comp_mean": 0.2122,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 433,
+          "src_rude_rate": 42.0,
+          "src_neg_link": 3.5,
+          "tar_n": 180,
+          "tar_rude_rate": 40.6,
+          "tar_neg_link": 5.6
+        },
+        "Early Campaign": {
+          "src_n": 657,
+          "src_rude_rate": 42.3,
+          "src_neg_link": 2.4,
+          "tar_n": 820,
+          "tar_rude_rate": 20.4,
+          "tar_neg_link": 1.6
+        },
+        "Election Approach": {
+          "src_n": 282,
+          "src_rude_rate": 28.4,
+          "src_neg_link": 2.8,
+          "tar_n": 265,
+          "tar_rude_rate": 44.5,
+          "tar_neg_link": 5.3
+        },
+        "Immediate Post": {
+          "src_n": 150,
+          "src_rude_rate": 45.3,
+          "src_neg_link": 6.7,
+          "tar_n": 180,
+          "tar_rude_rate": 51.7,
+          "tar_neg_link": 9.4
+        },
+        "Later Post": {
+          "src_n": 176,
+          "src_rude_rate": 33.0,
+          "src_neg_link": 1.1,
+          "tar_n": 253,
+          "tar_rude_rate": 42.7,
+          "tar_neg_link": 7.5
+        }
+      }
+    },
+    {
+      "camp": "Political Discussion (Left Leaning)",
+      "src_n": 830,
+      "src_rudeness": 0.5155,
+      "src_rude_rate": 47.59,
+      "src_neg_link_rate": 11.45,
+      "src_comp_mean": 0.0068,
+      "tar_n": 1582,
+      "tar_rudeness": 0.5633,
+      "tar_rude_rate": 56.7,
+      "tar_neg_link_rate": 15.68,
+      "tar_comp_mean": -0.0746,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 411,
+          "src_rude_rate": 47.9,
+          "src_neg_link": 13.4,
+          "tar_n": 822,
+          "tar_rude_rate": 58.0,
+          "tar_neg_link": 18.9
+        },
+        "Early Campaign": {
+          "src_n": 184,
+          "src_rude_rate": 48.9,
+          "src_neg_link": 7.6,
+          "tar_n": 355,
+          "tar_rude_rate": 54.4,
+          "tar_neg_link": 10.7
+        },
+        "Election Approach": {
+          "src_n": 107,
+          "src_rude_rate": 42.1,
+          "src_neg_link": 2.8,
+          "tar_n": 162,
+          "tar_rude_rate": 54.3,
+          "tar_neg_link": 11.1
+        },
+        "Immediate Post": {
+          "src_n": 68,
+          "src_rude_rate": 47.1,
+          "src_neg_link": 19.1,
+          "tar_n": 140,
+          "tar_rude_rate": 54.3,
+          "tar_neg_link": 12.1
+        },
+        "Later Post": {
+          "src_n": 60,
+          "src_rude_rate": 51.7,
+          "src_neg_link": 16.7,
+          "tar_n": 103,
+          "tar_rude_rate": 61.2,
+          "tar_neg_link": 19.4
+        }
+      }
+    },
+    {
+      "camp": "Third Party",
+      "src_n": 4732,
+      "src_rudeness": 0.5712,
+      "src_rude_rate": 55.64,
+      "src_neg_link_rate": 19.65,
+      "src_comp_mean": 0.0023,
+      "tar_n": 1360,
+      "tar_rudeness": 0.5225,
+      "tar_rude_rate": 49.12,
+      "tar_neg_link_rate": 12.35,
+      "tar_comp_mean": 0.0011,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 2058,
+          "src_rude_rate": 60.8,
+          "src_neg_link": 24.3,
+          "tar_n": 140,
+          "tar_rude_rate": 66.4,
+          "tar_neg_link": 25.7
+        },
+        "Early Campaign": {
+          "src_n": 873,
+          "src_rude_rate": 55.3,
+          "src_neg_link": 20.7,
+          "tar_n": 168,
+          "tar_rude_rate": 61.9,
+          "tar_neg_link": 18.5
+        },
+        "Election Approach": {
+          "src_n": 897,
+          "src_rude_rate": 47.5,
+          "src_neg_link": 13.0,
+          "tar_n": 624,
+          "tar_rude_rate": 43.8,
+          "tar_neg_link": 10.3
+        },
+        "Immediate Post": {
+          "src_n": 495,
+          "src_rude_rate": 51.1,
+          "src_neg_link": 12.1,
+          "tar_n": 269,
+          "tar_rude_rate": 47.6,
+          "tar_neg_link": 8.2
+        },
+        "Later Post": {
+          "src_n": 409,
+          "src_rude_rate": 53.5,
+          "src_neg_link": 17.6,
+          "tar_n": 159,
+          "tar_rude_rate": 44.0,
+          "tar_neg_link": 9.4
+        }
+      }
+    },
+    {
+      "camp": "Anti-Establishment",
+      "src_n": 626,
+      "src_rudeness": 0.5143,
+      "src_rude_rate": 50.64,
+      "src_neg_link_rate": 8.79,
+      "src_comp_mean": 0.0288,
+      "tar_n": 410,
+      "tar_rudeness": 0.5203,
+      "tar_rude_rate": 49.76,
+      "tar_neg_link_rate": 8.05,
+      "tar_comp_mean": 0.0431,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 298,
+          "src_rude_rate": 46.6,
+          "src_neg_link": 8.1,
+          "tar_n": 228,
+          "tar_rude_rate": 56.1,
+          "tar_neg_link": 9.6
+        },
+        "Early Campaign": {
+          "src_n": 136,
+          "src_rude_rate": 56.6,
+          "src_neg_link": 11.8,
+          "tar_n": 96,
+          "tar_rude_rate": 29.2,
+          "tar_neg_link": 4.2
+        },
+        "Election Approach": {
+          "src_n": 70,
+          "src_rude_rate": 51.4,
+          "src_neg_link": 4.3,
+          "tar_n": 32,
+          "tar_rude_rate": 46.9,
+          "tar_neg_link": 3.1
+        },
+        "Immediate Post": {
+          "src_n": 60,
+          "src_rude_rate": 50.0,
+          "src_neg_link": 5.0,
+          "tar_n": 20,
+          "tar_rude_rate": 70.0,
+          "tar_neg_link": 30.0
+        },
+        "Later Post": {
+          "src_n": 62,
+          "src_rude_rate": 56.5,
+          "src_neg_link": 14.5,
+          "tar_n": 34,
+          "tar_rude_rate": 55.9,
+          "tar_neg_link": 0.0
+        }
+      }
+    },
+    {
+      "camp": "States",
+      "src_n": 831,
+      "src_rudeness": 0.4443,
+      "src_rude_rate": 36.58,
+      "src_neg_link_rate": 4.69,
+      "src_comp_mean": 0.1641,
+      "tar_n": 829,
+      "tar_rudeness": 0.4714,
+      "tar_rude_rate": 41.62,
+      "tar_neg_link_rate": 11.58,
+      "tar_comp_mean": 0.0349,
+      "by_phase": {
+        "Baseline": {
+          "src_n": 431,
+          "src_rude_rate": 37.4,
+          "src_neg_link": 4.6,
+          "tar_n": 375,
+          "tar_rude_rate": 42.4,
+          "tar_neg_link": 13.3
+        },
+        "Early Campaign": {
+          "src_n": 168,
+          "src_rude_rate": 29.2,
+          "src_neg_link": 1.8,
+          "tar_n": 183,
+          "tar_rude_rate": 44.8,
+          "tar_neg_link": 9.3
+        },
+        "Election Approach": {
+          "src_n": 91,
+          "src_rude_rate": 36.3,
+          "src_neg_link": 1.1,
+          "tar_n": 97,
+          "tar_rude_rate": 50.5,
+          "tar_neg_link": 13.4
+        },
+        "Immediate Post": {
+          "src_n": 61,
+          "src_rude_rate": 34.4,
+          "src_neg_link": 6.6,
+          "tar_n": 75,
+          "tar_rude_rate": 37.3,
+          "tar_neg_link": 8.0
+        },
+        "Later Post": {
+          "src_n": 80,
+          "src_rude_rate": 50.0,
+          "src_neg_link": 13.8,
+          "tar_n": 99,
+          "tar_rude_rate": 27.3,
+          "tar_neg_link": 10.1
+        }
+      }
+    }
+  ],
+  "cross_camp_matrix": [
+    {
+      "src": "Pro Trump",
+      "tar": "Pro Trump",
+      "n": 90,
+      "rude_rate": 56.7,
+      "neg_link_rate": 26.7
+    },
+    {
+      "src": "Pro Trump",
+      "tar": "Pro Clinton",
+      "n": 151,
+      "rude_rate": 61.6,
+      "neg_link_rate": 14.6
+    },
+    {
+      "src": "Pro Trump",
+      "tar": "Pro Sanders",
+      "n": 17,
+      "rude_rate": 76.5,
+      "neg_link_rate": 17.6
+    },
+    {
+      "src": "Pro Trump",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 28,
+      "rude_rate": 64.3,
+      "neg_link_rate": 14.3
+    },
+    {
+      "src": "Pro Trump",
+      "tar": "Third Party",
+      "n": 24,
+      "rude_rate": 29.2,
+      "neg_link_rate": 8.3
+    },
+    {
+      "src": "Pro Trump",
+      "tar": "Anti-Establishment",
+      "n": 24,
+      "rude_rate": 25.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Pro Trump",
+      "tar": "States",
+      "n": 16,
+      "rude_rate": 62.5,
+      "neg_link_rate": 12.5
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "Pro Trump",
+      "n": 51,
+      "rude_rate": 54.9,
+      "neg_link_rate": 17.6
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "Pro Clinton",
+      "n": 294,
+      "rude_rate": 39.5,
+      "neg_link_rate": 13.6
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "Pro Sanders",
+      "n": 49,
+      "rude_rate": 38.8,
+      "neg_link_rate": 8.2
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 50,
+      "rude_rate": 64.0,
+      "neg_link_rate": 12.0
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "Third Party",
+      "n": 96,
+      "rude_rate": 64.6,
+      "neg_link_rate": 31.2
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "Anti-Establishment",
+      "n": 14,
+      "rude_rate": 71.4,
+      "neg_link_rate": 21.4
+    },
+    {
+      "src": "Pro Clinton",
+      "tar": "States",
+      "n": 21,
+      "rude_rate": 76.2,
+      "neg_link_rate": 28.6
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "Pro Trump",
+      "n": 1,
+      "rude_rate": 100.0,
+      "neg_link_rate": 100.0
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "Pro Clinton",
+      "n": 39,
+      "rude_rate": 38.5,
+      "neg_link_rate": 10.3
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "Pro Sanders",
+      "n": 208,
+      "rude_rate": 31.2,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 8,
+      "rude_rate": 37.5,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "Third Party",
+      "n": 34,
+      "rude_rate": 32.4,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "Anti-Establishment",
+      "n": 4,
+      "rude_rate": 25.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Pro Sanders",
+      "tar": "States",
+      "n": 11,
+      "rude_rate": 54.5,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "Pro Trump",
+      "n": 2,
+      "rude_rate": 100.0,
+      "neg_link_rate": 50.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "Pro Clinton",
+      "n": 14,
+      "rude_rate": 50.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "Pro Sanders",
+      "n": 7,
+      "rude_rate": 42.9,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 11,
+      "rude_rate": 54.5,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "Third Party",
+      "n": 5,
+      "rude_rate": 40.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "Anti-Establishment",
+      "n": 21,
+      "rude_rate": 42.9,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Political Discussion (Left Leaning)",
+      "tar": "States",
+      "n": 2,
+      "rude_rate": 0.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Third Party",
+      "tar": "Pro Trump",
+      "n": 41,
+      "rude_rate": 56.1,
+      "neg_link_rate": 22.0
+    },
+    {
+      "src": "Third Party",
+      "tar": "Pro Clinton",
+      "n": 122,
+      "rude_rate": 61.5,
+      "neg_link_rate": 23.8
+    },
+    {
+      "src": "Third Party",
+      "tar": "Pro Sanders",
+      "n": 33,
+      "rude_rate": 51.5,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Third Party",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 61,
+      "rude_rate": 45.9,
+      "neg_link_rate": 16.4
+    },
+    {
+      "src": "Third Party",
+      "tar": "Third Party",
+      "n": 195,
+      "rude_rate": 40.0,
+      "neg_link_rate": 4.6
+    },
+    {
+      "src": "Third Party",
+      "tar": "Anti-Establishment",
+      "n": 17,
+      "rude_rate": 82.4,
+      "neg_link_rate": 11.8
+    },
+    {
+      "src": "Third Party",
+      "tar": "States",
+      "n": 15,
+      "rude_rate": 53.3,
+      "neg_link_rate": 20.0
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "Pro Trump",
+      "n": 2,
+      "rude_rate": 50.0,
+      "neg_link_rate": 50.0
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "Pro Clinton",
+      "n": 4,
+      "rude_rate": 50.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "Pro Sanders",
+      "n": 5,
+      "rude_rate": 40.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 12,
+      "rude_rate": 33.3,
+      "neg_link_rate": 8.3
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "Third Party",
+      "n": 10,
+      "rude_rate": 30.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "Anti-Establishment",
+      "n": 14,
+      "rude_rate": 42.9,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "Anti-Establishment",
+      "tar": "States",
+      "n": 5,
+      "rude_rate": 80.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "States",
+      "tar": "Pro Trump",
+      "n": 1,
+      "rude_rate": 0.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "States",
+      "tar": "Pro Clinton",
+      "n": 7,
+      "rude_rate": 14.3,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "States",
+      "tar": "Pro Sanders",
+      "n": 40,
+      "rude_rate": 10.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "States",
+      "tar": "Political Discussion (Left Leaning)",
+      "n": 2,
+      "rude_rate": 50.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "States",
+      "tar": "Third Party",
+      "n": 1,
+      "rude_rate": 0.0,
+      "neg_link_rate": 0.0
+    },
+    {
+      "src": "States",
+      "tar": "Anti-Establishment",
+      "n": 0,
+      "rude_rate": null,
+      "neg_link_rate": null
+    },
+    {
+      "src": "States",
+      "tar": "States",
+      "n": 6,
+      "rude_rate": 50.0,
+      "neg_link_rate": 16.7
+    }
+  ],
+  "phase_summary": [
+    {
+      "group": "Political",
+      "phase": "Baseline",
+      "date_range": "Jan 2014 - Nov 7, 2015",
+      "n": 8203,
+      "rudeness_mean": 0.556,
+      "rude_rate": 54.1,
+      "neg_link_rate": 18.2,
+      "comp_mean": 0.007,
+      "comp_std": 0.518,
+      "extreme_rate": 41.1,
+      "pos_extreme_rate": 20.4,
+      "neg_extreme_rate": 20.7
+    },
+    {
+      "group": "Political",
+      "phase": "Early Campaign",
+      "date_range": "Nov 8, 2015 - Jul 10, 2016",
+      "n": 5701,
+      "rudeness_mean": 0.517,
+      "rude_rate": 47.4,
+      "neg_link_rate": 13.4,
+      "comp_mean": 0.076,
+      "comp_std": 0.505,
+      "extreme_rate": 39.7,
+      "pos_extreme_rate": 23.9,
+      "neg_extreme_rate": 15.8
+    },
+    {
+      "group": "Political",
+      "phase": "Election Approach",
+      "date_range": "Jul 11 - Nov 7, 2016",
+      "n": 3464,
+      "rudeness_mean": 0.526,
+      "rude_rate": 48.9,
+      "neg_link_rate": 13.5,
+      "comp_mean": 0.024,
+      "comp_std": 0.502,
+      "extreme_rate": 37.6,
+      "pos_extreme_rate": 19.9,
+      "neg_extreme_rate": 17.8
+    },
+    {
+      "group": "Political",
+      "phase": "Immediate Post",
+      "date_range": "Nov 8, 2016 - Feb 5, 2017",
+      "n": 2389,
+      "rudeness_mean": 0.543,
+      "rude_rate": 53.0,
+      "neg_link_rate": 13.5,
+      "comp_mean": -0.004,
+      "comp_std": 0.523,
+      "extreme_rate": 41.0,
+      "pos_extreme_rate": 19.5,
+      "neg_extreme_rate": 21.4
+    },
+    {
+      "group": "Political",
+      "phase": "Later Post",
+      "date_range": "Feb 6 - Apr 30, 2017",
+      "n": 2434,
+      "rudeness_mean": 0.533,
+      "rude_rate": 50.6,
+      "neg_link_rate": 14.3,
+      "comp_mean": -0.029,
+      "comp_std": 0.485,
+      "extreme_rate": 35.3,
+      "pos_extreme_rate": 15.2,
+      "neg_extreme_rate": 20.1
+    },
+    {
+      "group": "Non-Political",
+      "phase": "Baseline",
+      "date_range": "Jan 2014 - Nov 7, 2015",
+      "n": 309366,
+      "rudeness_mean": 0.461,
+      "rude_rate": 40.0,
+      "neg_link_rate": 10.6,
+      "comp_mean": 0.135,
+      "comp_std": 0.537,
+      "extreme_rate": 42.7,
+      "pos_extreme_rate": 28.1,
+      "neg_extreme_rate": 14.5
+    },
+    {
+      "group": "Non-Political",
+      "phase": "Early Campaign",
+      "date_range": "Nov 8, 2015 - Jul 10, 2016",
+      "n": 134942,
+      "rudeness_mean": 0.469,
+      "rude_rate": 41.3,
+      "neg_link_rate": 10.7,
+      "comp_mean": 0.126,
+      "comp_std": 0.554,
+      "extreme_rate": 44.3,
+      "pos_extreme_rate": 28.4,
+      "neg_extreme_rate": 15.9
+    },
+    {
+      "group": "Non-Political",
+      "phase": "Election Approach",
+      "date_range": "Jul 11 - Nov 7, 2016",
+      "n": 68025,
+      "rudeness_mean": 0.469,
+      "rude_rate": 41.4,
+      "neg_link_rate": 11.1,
+      "comp_mean": 0.13,
+      "comp_std": 0.554,
+      "extreme_rate": 44.4,
+      "pos_extreme_rate": 28.7,
+      "neg_extreme_rate": 15.7
+    },
+    {
+      "group": "Non-Political",
+      "phase": "Immediate Post",
+      "date_range": "Nov 8, 2016 - Feb 5, 2017",
+      "n": 52164,
+      "rudeness_mean": 0.468,
+      "rude_rate": 40.7,
+      "neg_link_rate": 10.7,
+      "comp_mean": 0.131,
+      "comp_std": 0.551,
+      "extreme_rate": 43.9,
+      "pos_extreme_rate": 28.6,
+      "neg_extreme_rate": 15.4
+    },
+    {
+      "group": "Non-Political",
+      "phase": "Later Post",
+      "date_range": "Feb 6 - Apr 30, 2017",
+      "n": 52632,
+      "rudeness_mean": 0.467,
+      "rude_rate": 40.4,
+      "neg_link_rate": 10.8,
+      "comp_mean": 0.128,
+      "comp_std": 0.544,
+      "extreme_rate": 43.1,
+      "pos_extreme_rate": 28.0,
+      "neg_extreme_rate": 15.2
+    }
+  ],
+  "simpsons_paradox": {
+    "did": [
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Early Campaign",
+        "coef": -0.0468,
+        "se": 0.0051,
+        "p": 0.0
+      },
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Election Approach",
+        "coef": -0.0381,
+        "se": 0.006,
+        "p": 0.0
+      },
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Immediate Post",
+        "coef": -0.0197,
+        "se": 0.0068,
+        "p": 0.0041
+      },
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Later Post",
+        "coef": -0.0282,
+        "se": 0.0068,
+        "p": 0.0
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Early Campaign",
+        "coef": -0.0803,
+        "se": 0.0088,
+        "p": 0.0
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Election Approach",
+        "coef": -0.0659,
+        "se": 0.0103,
+        "p": 0.0
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Immediate Post",
+        "coef": -0.0179,
+        "se": 0.0118,
+        "p": 0.1299
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Later Post",
+        "coef": -0.0383,
+        "se": 0.0118,
+        "p": 0.0011
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Early Campaign",
+        "coef": -0.0495,
+        "se": 0.0063,
+        "p": 0.0
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Election Approach",
+        "coef": -0.0522,
+        "se": 0.0073,
+        "p": 0.0
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Immediate Post",
+        "coef": -0.0481,
+        "se": 0.0083,
+        "p": 0.0
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Later Post",
+        "coef": -0.0406,
+        "se": 0.0084,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Early Campaign",
+        "coef": -0.0222,
+        "se": 0.002,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Election Approach",
+        "coef": -0.0154,
+        "se": 0.0024,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Immediate Post",
+        "coef": -0.0057,
+        "se": 0.0028,
+        "p": 0.0405
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Later Post",
+        "coef": -0.0063,
+        "se": 0.0028,
+        "p": 0.0248
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Early Campaign",
+        "coef": 0.0779,
+        "se": 0.009,
+        "p": 0.0
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Election Approach",
+        "coef": 0.0226,
+        "se": 0.0105,
+        "p": 0.0316
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Immediate Post",
+        "coef": -0.0061,
+        "se": 0.0124,
+        "p": 0.6222
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Later Post",
+        "coef": -0.0291,
+        "se": 0.0117,
+        "p": 0.0125
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Early Campaign",
+        "coef": -0.0299,
+        "se": 0.0056,
+        "p": 0.0
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Election Approach",
+        "coef": -0.0418,
+        "se": 0.0067,
+        "p": 0.0
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Immediate Post",
+        "coef": -0.0111,
+        "se": 0.0076,
+        "p": 0.1459
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Later Post",
+        "coef": -0.0446,
+        "se": 0.0074,
+        "p": 0.0
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Early Campaign",
+        "coef": -0.031,
+        "se": 0.0086,
+        "p": 0.0003
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Election Approach",
+        "coef": -0.0519,
+        "se": 0.0101,
+        "p": 0.0
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Immediate Post",
+        "coef": -0.0138,
+        "se": 0.0117,
+        "p": 0.2387
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Later Post",
+        "coef": -0.063,
+        "se": 0.0113,
+        "p": 0.0
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Early Campaign",
+        "coef": 0.0322,
+        "se": 0.0073,
+        "p": 0.0
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Election Approach",
+        "coef": -0.0106,
+        "se": 0.0083,
+        "p": 0.2024
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Immediate Post",
+        "coef": -0.0123,
+        "se": 0.0095,
+        "p": 0.197
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Later Post",
+        "coef": -0.0504,
+        "se": 0.0088,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Early Campaign",
+        "coef": -0.0632,
+        "se": 0.0067,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Election Approach",
+        "coef": -0.0413,
+        "se": 0.008,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Immediate Post",
+        "coef": -0.0015,
+        "se": 0.0097,
+        "p": 0.8763
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Later Post",
+        "coef": -0.0126,
+        "se": 0.0094,
+        "p": 0.1827
+      }
+    ],
+    "within": [
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Early Campaign",
+        "coef": -0.0106,
+        "se": 0.0054,
+        "p": 0.0509
+      },
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Election Approach",
+        "coef": 0.0047,
+        "se": 0.0082,
+        "p": 0.566
+      },
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Immediate Post",
+        "coef": 0.0016,
+        "se": 0.009,
+        "p": 0.8574
+      },
+      {
+        "metric": "RUDENESS_SCORE",
+        "metric_name": "Rudeness score",
+        "phase": "Later Post",
+        "coef": 0.0087,
+        "se": 0.0086,
+        "p": 0.3152
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Early Campaign",
+        "coef": -0.0187,
+        "se": 0.009,
+        "p": 0.0377
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Election Approach",
+        "coef": -0.0016,
+        "se": 0.0135,
+        "p": 0.9061
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Immediate Post",
+        "coef": 0.0075,
+        "se": 0.0151,
+        "p": 0.6199
+      },
+      {
+        "metric": "IS_RUDE_NUM",
+        "metric_name": "Rude post rate",
+        "phase": "Later Post",
+        "coef": 0.0159,
+        "se": 0.0145,
+        "p": 0.2731
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Early Campaign",
+        "coef": -0.0079,
+        "se": 0.0069,
+        "p": 0.2537
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Election Approach",
+        "coef": 0.0071,
+        "se": 0.0107,
+        "p": 0.5047
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Immediate Post",
+        "coef": -0.0261,
+        "se": 0.0112,
+        "p": 0.0196
+      },
+      {
+        "metric": "IS_NEG_LINK",
+        "metric_name": "Negative link rate",
+        "phase": "Later Post",
+        "coef": -0.0068,
+        "se": 0.0114,
+        "p": 0.5507
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Early Campaign",
+        "coef": -0.0013,
+        "se": 0.0022,
+        "p": 0.5586
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Election Approach",
+        "coef": -0.0014,
+        "se": 0.0034,
+        "p": 0.6905
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Immediate Post",
+        "coef": 0.0019,
+        "se": 0.0037,
+        "p": 0.6051
+      },
+      {
+        "metric": "NEG_SENTIMENT",
+        "metric_name": "VADER negative tone",
+        "phase": "Later Post",
+        "coef": 0.011,
+        "se": 0.0038,
+        "p": 0.0038
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Early Campaign",
+        "coef": -0.0077,
+        "se": 0.0088,
+        "p": 0.3835
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Election Approach",
+        "coef": 0.0122,
+        "se": 0.0138,
+        "p": 0.3757
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Immediate Post",
+        "coef": 0.0116,
+        "se": 0.0157,
+        "p": 0.459
+      },
+      {
+        "metric": "COMP_SENTIMENT",
+        "metric_name": "VADER compound sentiment",
+        "phase": "Later Post",
+        "coef": -0.0399,
+        "se": 0.0143,
+        "p": 0.0055
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Early Campaign",
+        "coef": -0.0224,
+        "se": 0.0057,
+        "p": 0.0001
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Election Approach",
+        "coef": -0.009,
+        "se": 0.0087,
+        "p": 0.3019
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Immediate Post",
+        "coef": 0.0208,
+        "se": 0.0093,
+        "p": 0.0265
+      },
+      {
+        "metric": "ABS_COMP",
+        "metric_name": "Tone intensity (|Compound|)",
+        "phase": "Later Post",
+        "coef": -0.0128,
+        "se": 0.0089,
+        "p": 0.1513
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Early Campaign",
+        "coef": -0.0272,
+        "se": 0.009,
+        "p": 0.0025
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Election Approach",
+        "coef": -0.0146,
+        "se": 0.0135,
+        "p": 0.2802
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Immediate Post",
+        "coef": 0.0106,
+        "se": 0.015,
+        "p": 0.4809
+      },
+      {
+        "metric": "EXTREME_TONE",
+        "metric_name": "Extreme tone share (|Comp| >= 0.5)",
+        "phase": "Later Post",
+        "coef": -0.0281,
+        "se": 0.0144,
+        "p": 0.0517
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Early Campaign",
+        "coef": -0.0133,
+        "se": 0.0071,
+        "p": 0.0628
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Election Approach",
+        "coef": -0.0067,
+        "se": 0.0107,
+        "p": 0.5321
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Immediate Post",
+        "coef": 0.0009,
+        "se": 0.0116,
+        "p": 0.9355
+      },
+      {
+        "metric": "POS_EXTREME",
+        "metric_name": "Positive extreme share (Comp >= 0.5)",
+        "phase": "Later Post",
+        "coef": -0.0439,
+        "se": 0.0104,
+        "p": 0.0
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Early Campaign",
+        "coef": -0.0139,
+        "se": 0.0072,
+        "p": 0.0525
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Election Approach",
+        "coef": -0.0079,
+        "se": 0.0111,
+        "p": 0.4757
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Immediate Post",
+        "coef": 0.0096,
+        "se": 0.0129,
+        "p": 0.4543
+      },
+      {
+        "metric": "NEG_EXTREME",
+        "metric_name": "Negative extreme share (Comp <= -0.5)",
+        "phase": "Later Post",
+        "coef": 0.0158,
+        "se": 0.0125,
+        "p": 0.2062
+      }
+    ]
+  }
+}

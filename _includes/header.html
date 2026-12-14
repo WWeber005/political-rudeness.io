@@ -1,0 +1,29 @@
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li class="dropdown">
+          <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+            Resources <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a href="https://snap.stanford.edu/data/soc-RedditHyperlinks.html" target="_blank" rel="noopener">SNAP Hyperlinks Dataset</a></li>
+            <li><a href="https://snap.stanford.edu/data/web-RedditEmbeddings.html" target="_blank" rel="noopener">Subreddit Embeddings</a></li>
+            <li><a href="https://github.com/epfl-ada/ada2026-ada-2026-project-group-36" target="_blank" rel="noopener">GitHub Repository</a></li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <button type="button" class="dropdown-toggle" aria-expanded="false" aria-haspopup="true">
+            About <span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a href="{{ '/project/' | relative_url }}">Project &amp; Methods</a></li>
+            <li><a href="{{ '/team/' | relative_url }}">Team FlagADA</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  <div class="reading-progress" aria-hidden="true"><div class="reading-progress-bar" id="reading-progress-bar"></div></div>
+</header>

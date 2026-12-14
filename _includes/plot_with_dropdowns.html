@@ -1,0 +1,10 @@
+{% capture config_path %}/assets/plots/{{ include.plot_folder }}/{{ include.plot_folder }}.json{% endcapture %}
+{% assign plot_height = include.height | default: '750px' %}
+
+<div class="plot-container"
+     data-config-url="{{ config_path | relative_url }}">
+    <div class="plot-dropdowns"></div>
+    <iframe class="plot-frame"
+            style="width: 100%; height: {{ plot_height }}; border: none;">
+    </iframe>
+</div>

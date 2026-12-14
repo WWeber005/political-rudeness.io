@@ -1,0 +1,543 @@
+{
+  "title": "Properties Evolution",
+  "dropdowns": [
+    {
+      "id": "property",
+      "label": "Property",
+      "options": [
+        {
+          "label": "NB_CHARS",
+          "value": "NB_CHARS"
+        },
+        {
+          "label": "NB_CHARS_W/O_WHITE_SPACES",
+          "value": "NB_CHARS_W/O_WHITE_SPACES"
+        },
+        {
+          "label": "FRAC_ALPH_CHARS",
+          "value": "FRAC_ALPH_CHARS"
+        },
+        {
+          "label": "FRAC_DIGITS",
+          "value": "FRAC_DIGITS"
+        },
+        {
+          "label": "FRAC_UPPER_CHARS",
+          "value": "FRAC_UPPER_CHARS"
+        },
+        {
+          "label": "FRAC_WHITE_SPACES",
+          "value": "FRAC_WHITE_SPACES"
+        },
+        {
+          "label": "FRAC_SPECIAL_CHARS",
+          "value": "FRAC_SPECIAL_CHARS"
+        },
+        {
+          "label": "NB_WORDS",
+          "value": "NB_WORDS"
+        },
+        {
+          "label": "NB_UNIQUE_WORDS",
+          "value": "NB_UNIQUE_WORDS"
+        },
+        {
+          "label": "NB_LONG_WORDS",
+          "value": "NB_LONG_WORDS"
+        },
+        {
+          "label": "AVG_WORD_LENGTH",
+          "value": "AVG_WORD_LENGTH"
+        },
+        {
+          "label": "NB_UNIQUE_STOPWORDS",
+          "value": "NB_UNIQUE_STOPWORDS"
+        },
+        {
+          "label": "FRAC_STOPWORDS",
+          "value": "FRAC_STOPWORDS"
+        },
+        {
+          "label": "NB_SENTENCES",
+          "value": "NB_SENTENCES"
+        },
+        {
+          "label": "NB_LONG_SENTENCES",
+          "value": "NB_LONG_SENTENCES"
+        },
+        {
+          "label": "AVG_NB_CHARS_PER_SENTENCE",
+          "value": "AVG_NB_CHARS_PER_SENTENCE"
+        },
+        {
+          "label": "AVG_NB_WORDS_PER_SENTENCE",
+          "value": "AVG_NB_WORDS_PER_SENTENCE"
+        },
+        {
+          "label": "AUTOMATED_READABILITY_INDEX",
+          "value": "AUTOMATED_READABILITY_INDEX"
+        },
+        {
+          "label": "POS_SENTIMENT",
+          "value": "POS_SENTIMENT"
+        },
+        {
+          "label": "NEG_SENTIMENT",
+          "value": "NEG_SENTIMENT"
+        },
+        {
+          "label": "COMP_SENTIMENT",
+          "value": "COMP_SENTIMENT"
+        },
+        {
+          "label": "LIWC_FUNCT",
+          "value": "LIWC_FUNCT"
+        },
+        {
+          "label": "LIWC_PRONOUN",
+          "value": "LIWC_PRONOUN"
+        },
+        {
+          "label": "LIWC_PPRON",
+          "value": "LIWC_PPRON"
+        },
+        {
+          "label": "LIWC_I",
+          "value": "LIWC_I"
+        },
+        {
+          "label": "LIWC_WE",
+          "value": "LIWC_WE"
+        },
+        {
+          "label": "LIWC_YOU",
+          "value": "LIWC_YOU"
+        },
+        {
+          "label": "LIWC_SHEHE",
+          "value": "LIWC_SHEHE"
+        },
+        {
+          "label": "LIWC_THEY",
+          "value": "LIWC_THEY"
+        },
+        {
+          "label": "LIWC_IPRON",
+          "value": "LIWC_IPRON"
+        },
+        {
+          "label": "LIWC_ARTICLE",
+          "value": "LIWC_ARTICLE"
+        },
+        {
+          "label": "LIWC_VERBS",
+          "value": "LIWC_VERBS"
+        },
+        {
+          "label": "LIWC_AUXVB",
+          "value": "LIWC_AUXVB"
+        },
+        {
+          "label": "LIWC_PAST",
+          "value": "LIWC_PAST"
+        },
+        {
+          "label": "LIWC_PRESENT",
+          "value": "LIWC_PRESENT"
+        },
+        {
+          "label": "LIWC_FUTURE",
+          "value": "LIWC_FUTURE"
+        },
+        {
+          "label": "LIWC_ADVERBS",
+          "value": "LIWC_ADVERBS"
+        },
+        {
+          "label": "LIWC_PREP",
+          "value": "LIWC_PREP"
+        },
+        {
+          "label": "LIWC_CONJ",
+          "value": "LIWC_CONJ"
+        },
+        {
+          "label": "LIWC_NEGATE",
+          "value": "LIWC_NEGATE"
+        },
+        {
+          "label": "LIWC_QUANT",
+          "value": "LIWC_QUANT"
+        },
+        {
+          "label": "LIWC_NUMBERS",
+          "value": "LIWC_NUMBERS"
+        },
+        {
+          "label": "LIWC_SWEAR",
+          "value": "LIWC_SWEAR"
+        },
+        {
+          "label": "LIWC_SOCIAL",
+          "value": "LIWC_SOCIAL"
+        },
+        {
+          "label": "LIWC_FAMILY",
+          "value": "LIWC_FAMILY"
+        },
+        {
+          "label": "LIWC_FRIENDS",
+          "value": "LIWC_FRIENDS"
+        },
+        {
+          "label": "LIWC_HUMANS",
+          "value": "LIWC_HUMANS"
+        },
+        {
+          "label": "LIWC_AFFECT",
+          "value": "LIWC_AFFECT"
+        },
+        {
+          "label": "LIWC_POSEMO",
+          "value": "LIWC_POSEMO"
+        },
+        {
+          "label": "LIWC_NEGEMO",
+          "value": "LIWC_NEGEMO"
+        },
+        {
+          "label": "LIWC_ANX",
+          "value": "LIWC_ANX"
+        },
+        {
+          "label": "LIWC_ANGER",
+          "value": "LIWC_ANGER"
+        },
+        {
+          "label": "LIWC_SAD",
+          "value": "LIWC_SAD"
+        },
+        {
+          "label": "LIWC_COGMECH",
+          "value": "LIWC_COGMECH"
+        },
+        {
+          "label": "LIWC_INSIGHT",
+          "value": "LIWC_INSIGHT"
+        },
+        {
+          "label": "LIWC_CAUSE",
+          "value": "LIWC_CAUSE"
+        },
+        {
+          "label": "LIWC_DISCREP",
+          "value": "LIWC_DISCREP"
+        },
+        {
+          "label": "LIWC_TENTAT",
+          "value": "LIWC_TENTAT"
+        },
+        {
+          "label": "LIWC_CERTAIN",
+          "value": "LIWC_CERTAIN"
+        },
+        {
+          "label": "LIWC_INHIB",
+          "value": "LIWC_INHIB"
+        },
+        {
+          "label": "LIWC_INCL",
+          "value": "LIWC_INCL"
+        },
+        {
+          "label": "LIWC_EXCL",
+          "value": "LIWC_EXCL"
+        },
+        {
+          "label": "LIWC_PERCEPT",
+          "value": "LIWC_PERCEPT"
+        },
+        {
+          "label": "LIWC_SEE",
+          "value": "LIWC_SEE"
+        },
+        {
+          "label": "LIWC_HEAR",
+          "value": "LIWC_HEAR"
+        },
+        {
+          "label": "LIWC_FEEL",
+          "value": "LIWC_FEEL"
+        },
+        {
+          "label": "LIWC_BIO",
+          "value": "LIWC_BIO"
+        },
+        {
+          "label": "LIWC_BODY",
+          "value": "LIWC_BODY"
+        },
+        {
+          "label": "LIWC_HEALTH",
+          "value": "LIWC_HEALTH"
+        },
+        {
+          "label": "LIWC_SEXUAL",
+          "value": "LIWC_SEXUAL"
+        },
+        {
+          "label": "LIWC_INGEST",
+          "value": "LIWC_INGEST"
+        },
+        {
+          "label": "LIWC_RELATIV",
+          "value": "LIWC_RELATIV"
+        },
+        {
+          "label": "LIWC_MOTION",
+          "value": "LIWC_MOTION"
+        },
+        {
+          "label": "LIWC_SPACE",
+          "value": "LIWC_SPACE"
+        },
+        {
+          "label": "LIWC_TIME",
+          "value": "LIWC_TIME"
+        },
+        {
+          "label": "LIWC_WORK",
+          "value": "LIWC_WORK"
+        },
+        {
+          "label": "LIWC_ACHIEV",
+          "value": "LIWC_ACHIEV"
+        },
+        {
+          "label": "LIWC_LEISURE",
+          "value": "LIWC_LEISURE"
+        },
+        {
+          "label": "LIWC_HOME",
+          "value": "LIWC_HOME"
+        },
+        {
+          "label": "LIWC_MONEY",
+          "value": "LIWC_MONEY"
+        },
+        {
+          "label": "LIWC_RELIG",
+          "value": "LIWC_RELIG"
+        },
+        {
+          "label": "LIWC_DEATH",
+          "value": "LIWC_DEATH"
+        },
+        {
+          "label": "LIWC_ASSENT",
+          "value": "LIWC_ASSENT"
+        },
+        {
+          "label": "LIWC_DISSENT",
+          "value": "LIWC_DISSENT"
+        },
+        {
+          "label": "LIWC_NONFLU",
+          "value": "LIWC_NONFLU"
+        },
+        {
+          "label": "LIWC_FILLER",
+          "value": "LIWC_FILLER"
+        }
+      ]
+    },
+    {
+      "id": "political_only",
+      "label": "Political only",
+      "options": [
+        {
+          "label": "False",
+          "value": false
+        },
+        {
+          "label": "True",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "plots": {
+    "0_0": "properties_evolution_0_0.html",
+    "0_1": "properties_evolution_0_1.html",
+    "1_0": "properties_evolution_1_0.html",
+    "1_1": "properties_evolution_1_1.html",
+    "2_0": "properties_evolution_2_0.html",
+    "2_1": "properties_evolution_2_1.html",
+    "3_0": "properties_evolution_3_0.html",
+    "3_1": "properties_evolution_3_1.html",
+    "4_0": "properties_evolution_4_0.html",
+    "4_1": "properties_evolution_4_1.html",
+    "5_0": "properties_evolution_5_0.html",
+    "5_1": "properties_evolution_5_1.html",
+    "6_0": "properties_evolution_6_0.html",
+    "6_1": "properties_evolution_6_1.html",
+    "7_0": "properties_evolution_7_0.html",
+    "7_1": "properties_evolution_7_1.html",
+    "8_0": "properties_evolution_8_0.html",
+    "8_1": "properties_evolution_8_1.html",
+    "9_0": "properties_evolution_9_0.html",
+    "9_1": "properties_evolution_9_1.html",
+    "10_0": "properties_evolution_10_0.html",
+    "10_1": "properties_evolution_10_1.html",
+    "11_0": "properties_evolution_11_0.html",
+    "11_1": "properties_evolution_11_1.html",
+    "12_0": "properties_evolution_12_0.html",
+    "12_1": "properties_evolution_12_1.html",
+    "13_0": "properties_evolution_13_0.html",
+    "13_1": "properties_evolution_13_1.html",
+    "14_0": "properties_evolution_14_0.html",
+    "14_1": "properties_evolution_14_1.html",
+    "15_0": "properties_evolution_15_0.html",
+    "15_1": "properties_evolution_15_1.html",
+    "16_0": "properties_evolution_16_0.html",
+    "16_1": "properties_evolution_16_1.html",
+    "17_0": "properties_evolution_17_0.html",
+    "17_1": "properties_evolution_17_1.html",
+    "18_0": "properties_evolution_18_0.html",
+    "18_1": "properties_evolution_18_1.html",
+    "19_0": "properties_evolution_19_0.html",
+    "19_1": "properties_evolution_19_1.html",
+    "20_0": "properties_evolution_20_0.html",
+    "20_1": "properties_evolution_20_1.html",
+    "21_0": "properties_evolution_21_0.html",
+    "21_1": "properties_evolution_21_1.html",
+    "22_0": "properties_evolution_22_0.html",
+    "22_1": "properties_evolution_22_1.html",
+    "23_0": "properties_evolution_23_0.html",
+    "23_1": "properties_evolution_23_1.html",
+    "24_0": "properties_evolution_24_0.html",
+    "24_1": "properties_evolution_24_1.html",
+    "25_0": "properties_evolution_25_0.html",
+    "25_1": "properties_evolution_25_1.html",
+    "26_0": "properties_evolution_26_0.html",
+    "26_1": "properties_evolution_26_1.html",
+    "27_0": "properties_evolution_27_0.html",
+    "27_1": "properties_evolution_27_1.html",
+    "28_0": "properties_evolution_28_0.html",
+    "28_1": "properties_evolution_28_1.html",
+    "29_0": "properties_evolution_29_0.html",
+    "29_1": "properties_evolution_29_1.html",
+    "30_0": "properties_evolution_30_0.html",
+    "30_1": "properties_evolution_30_1.html",
+    "31_0": "properties_evolution_31_0.html",
+    "31_1": "properties_evolution_31_1.html",
+    "32_0": "properties_evolution_32_0.html",
+    "32_1": "properties_evolution_32_1.html",
+    "33_0": "properties_evolution_33_0.html",
+    "33_1": "properties_evolution_33_1.html",
+    "34_0": "properties_evolution_34_0.html",
+    "34_1": "properties_evolution_34_1.html",
+    "35_0": "properties_evolution_35_0.html",
+    "35_1": "properties_evolution_35_1.html",
+    "36_0": "properties_evolution_36_0.html",
+    "36_1": "properties_evolution_36_1.html",
+    "37_0": "properties_evolution_37_0.html",
+    "37_1": "properties_evolution_37_1.html",
+    "38_0": "properties_evolution_38_0.html",
+    "38_1": "properties_evolution_38_1.html",
+    "39_0": "properties_evolution_39_0.html",
+    "39_1": "properties_evolution_39_1.html",
+    "40_0": "properties_evolution_40_0.html",
+    "40_1": "properties_evolution_40_1.html",
+    "41_0": "properties_evolution_41_0.html",
+    "41_1": "properties_evolution_41_1.html",
+    "42_0": "properties_evolution_42_0.html",
+    "42_1": "properties_evolution_42_1.html",
+    "43_0": "properties_evolution_43_0.html",
+    "43_1": "properties_evolution_43_1.html",
+    "44_0": "properties_evolution_44_0.html",
+    "44_1": "properties_evolution_44_1.html",
+    "45_0": "properties_evolution_45_0.html",
+    "45_1": "properties_evolution_45_1.html",
+    "46_0": "properties_evolution_46_0.html",
+    "46_1": "properties_evolution_46_1.html",
+    "47_0": "properties_evolution_47_0.html",
+    "47_1": "properties_evolution_47_1.html",
+    "48_0": "properties_evolution_48_0.html",
+    "48_1": "properties_evolution_48_1.html",
+    "49_0": "properties_evolution_49_0.html",
+    "49_1": "properties_evolution_49_1.html",
+    "50_0": "properties_evolution_50_0.html",
+    "50_1": "properties_evolution_50_1.html",
+    "51_0": "properties_evolution_51_0.html",
+    "51_1": "properties_evolution_51_1.html",
+    "52_0": "properties_evolution_52_0.html",
+    "52_1": "properties_evolution_52_1.html",
+    "53_0": "properties_evolution_53_0.html",
+    "53_1": "properties_evolution_53_1.html",
+    "54_0": "properties_evolution_54_0.html",
+    "54_1": "properties_evolution_54_1.html",
+    "55_0": "properties_evolution_55_0.html",
+    "55_1": "properties_evolution_55_1.html",
+    "56_0": "properties_evolution_56_0.html",
+    "56_1": "properties_evolution_56_1.html",
+    "57_0": "properties_evolution_57_0.html",
+    "57_1": "properties_evolution_57_1.html",
+    "58_0": "properties_evolution_58_0.html",
+    "58_1": "properties_evolution_58_1.html",
+    "59_0": "properties_evolution_59_0.html",
+    "59_1": "properties_evolution_59_1.html",
+    "60_0": "properties_evolution_60_0.html",
+    "60_1": "properties_evolution_60_1.html",
+    "61_0": "properties_evolution_61_0.html",
+    "61_1": "properties_evolution_61_1.html",
+    "62_0": "properties_evolution_62_0.html",
+    "62_1": "properties_evolution_62_1.html",
+    "63_0": "properties_evolution_63_0.html",
+    "63_1": "properties_evolution_63_1.html",
+    "64_0": "properties_evolution_64_0.html",
+    "64_1": "properties_evolution_64_1.html",
+    "65_0": "properties_evolution_65_0.html",
+    "65_1": "properties_evolution_65_1.html",
+    "66_0": "properties_evolution_66_0.html",
+    "66_1": "properties_evolution_66_1.html",
+    "67_0": "properties_evolution_67_0.html",
+    "67_1": "properties_evolution_67_1.html",
+    "68_0": "properties_evolution_68_0.html",
+    "68_1": "properties_evolution_68_1.html",
+    "69_0": "properties_evolution_69_0.html",
+    "69_1": "properties_evolution_69_1.html",
+    "70_0": "properties_evolution_70_0.html",
+    "70_1": "properties_evolution_70_1.html",
+    "71_0": "properties_evolution_71_0.html",
+    "71_1": "properties_evolution_71_1.html",
+    "72_0": "properties_evolution_72_0.html",
+    "72_1": "properties_evolution_72_1.html",
+    "73_0": "properties_evolution_73_0.html",
+    "73_1": "properties_evolution_73_1.html",
+    "74_0": "properties_evolution_74_0.html",
+    "74_1": "properties_evolution_74_1.html",
+    "75_0": "properties_evolution_75_0.html",
+    "75_1": "properties_evolution_75_1.html",
+    "76_0": "properties_evolution_76_0.html",
+    "76_1": "properties_evolution_76_1.html",
+    "77_0": "properties_evolution_77_0.html",
+    "77_1": "properties_evolution_77_1.html",
+    "78_0": "properties_evolution_78_0.html",
+    "78_1": "properties_evolution_78_1.html",
+    "79_0": "properties_evolution_79_0.html",
+    "79_1": "properties_evolution_79_1.html",
+    "80_0": "properties_evolution_80_0.html",
+    "80_1": "properties_evolution_80_1.html",
+    "81_0": "properties_evolution_81_0.html",
+    "81_1": "properties_evolution_81_1.html",
+    "82_0": "properties_evolution_82_0.html",
+    "82_1": "properties_evolution_82_1.html",
+    "83_0": "properties_evolution_83_0.html",
+    "83_1": "properties_evolution_83_1.html",
+    "84_0": "properties_evolution_84_0.html",
+    "84_1": "properties_evolution_84_1.html",
+    "85_0": "properties_evolution_85_0.html",
+    "85_1": "properties_evolution_85_1.html"
+  }
+}

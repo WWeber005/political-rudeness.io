@@ -1,0 +1,38 @@
+<div class="reveal-plot" id="{{ include.id }}" data-reveal-plot>
+  {% if include.prompt %}
+  <p class="reveal-prompt">{{ include.prompt }}</p>
+  {% endif %}
+
+  <div class="reveal-frames" style="--reveal-height: {{ include.height | default: '560px' }};">
+    <iframe
+      class="reveal-frame before"
+      src="{{ include.before | relative_url }}"
+      title="{{ include.title_before | default: 'Unlabeled subreddit clusters interactive map' }}"
+      loading="lazy"></iframe>
+    <iframe
+      class="reveal-frame after"
+      src="{{ include.after | relative_url }}"
+      title="{{ include.title_after | default: 'Labeled subreddit clusters interactive map' }}"
+      loading="lazy"></iframe>
+  </div>
+
+  <div class="reveal-toolbar">
+    <button
+      type="button"
+      class="btn-archive reveal-btn"
+      aria-pressed="false"
+      data-label-show="{{ include.button | default: 'Reveal the political cluster' }}"
+      data-label-hide="{{ include.button_hide | default: 'Return to unlabeled map' }}">
+      {{ include.button | default: "Reveal the political cluster" }}
+    </button>
+    <span class="reveal-status" aria-live="polite">
+      {{ include.hint_before | default: "Hover any dot to inspect a subreddit name, then reveal the theme labels." }}
+    </span>
+  </div>
+
+  {% if include.caption_after %}
+  <div class="reveal-answer-note" hidden>
+    {{ include.caption_after }}
+  </div>
+  {% endif %}
+</div>

@@ -1,0 +1,68 @@
+{
+  "title": "Properties Per Political Camp",
+  "dropdowns": [
+    {
+      "id": "property",
+      "label": "Property",
+      "options": [
+        {
+          "label": "FRAC_DIGITS",
+          "value": "FRAC_DIGITS"
+        },
+        {
+          "label": "FRAC_STOPWORDS",
+          "value": "FRAC_STOPWORDS"
+        },
+        {
+          "label": "LIWC_I",
+          "value": "LIWC_I"
+        },
+        {
+          "label": "LIWC_WE",
+          "value": "LIWC_WE"
+        },
+        {
+          "label": "LIWC_THEY",
+          "value": "LIWC_THEY"
+        },
+        {
+          "label": "LIWC_SWEAR",
+          "value": "LIWC_SWEAR"
+        },
+        {
+          "label": "LIWC_SOCIAL",
+          "value": "LIWC_SOCIAL"
+        },
+        {
+          "label": "LIWC_ANX",
+          "value": "LIWC_ANX"
+        },
+        {
+          "label": "LIWC_ANGER",
+          "value": "LIWC_ANGER"
+        },
+        {
+          "label": "LIWC_INCL",
+          "value": "LIWC_INCL"
+        },
+        {
+          "label": "LIWC_EXCL",
+          "value": "LIWC_EXCL"
+        }
+      ]
+    }
+  ],
+  "plots": {
+    "0": "properties_per_political_camp_0.html",
+    "1": "properties_per_political_camp_1.html",
+    "2": "properties_per_political_camp_2.html",
+    "3": "properties_per_political_camp_3.html",
+    "4": "properties_per_political_camp_4.html",
+    "5": "properties_per_political_camp_5.html",
+    "6": "properties_per_political_camp_6.html",
+    "7": "properties_per_political_camp_7.html",
+    "8": "properties_per_political_camp_8.html",
+    "9": "properties_per_political_camp_9.html",
+    "10": "properties_per_political_camp_10.html"
+  }
+}

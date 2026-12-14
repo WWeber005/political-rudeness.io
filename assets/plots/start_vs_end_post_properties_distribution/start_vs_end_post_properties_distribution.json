@@ -1,0 +1,23 @@
+{
+  "title": "Start Vs End Post Properties Distribution",
+  "dropdowns": [
+    {
+      "id": "political_only",
+      "label": "Political only",
+      "options": [
+        {
+          "label": "False",
+          "value": false
+        },
+        {
+          "label": "True",
+          "value": true
+        }
+      ]
+    }
+  ],
+  "plots": {
+    "0": "start_vs_end_post_properties_distribution_0.html",
+    "1": "start_vs_end_post_properties_distribution_1.html"
+  }
+}
