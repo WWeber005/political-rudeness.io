@@ -1,6 +1,7 @@
 # Project website
 
 Static site built with [Jekyll](https://jekyllrb.com/), without any theme. All the site content lives in this `website/` folder.
+To access the website, click on the following link: https://wweber005.github.io/political-rudeness.io/
 
 ## Prerequisites
 
