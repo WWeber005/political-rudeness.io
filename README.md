@@ -50,21 +50,36 @@ cd website
 bundle exec jekyll serve --livereload --open-url
 ```
 
-Then open http://localhost:4000. Changes are picked up automatically. Only `_config.yml` requires stopping the server (Ctrl + C) and restarting it.
+Then open **http://127.0.0.1:4000/political-rudeness/**. Changes are picked up automatically. Only `_config.yml` requires stopping the server (Ctrl + C) and restarting it.
 
 ## Structure
 
 ```
 website/
-├── Gemfile                  # Ruby dependencies
-├── _config.yml              # site title, description, url, baseurl
-├── _layouts/default.html    # page skeleton (head, header, hero, footer)
-├── _includes/header.html    # top bar with the Resources and About menus
-├── assets/css/style.css     # all the styling
-├── assets/images/hero.jpg   # hero banner image of the home page
-├── index.md                 # home page
-├── team.md                  # Team page
-└── project.md               # Project page
+├── Gemfile                  # Ruby/Jekyll dependencies
+├── Gemfile.lock             # pinned dependency versions
+├── _config.yml              # site title, description, URL and baseurl
+├── _layouts/
+│   └── default.html         # page skeleton (head, header, content and footer)
+├── _includes/
+│   ├── header.html          # navigation and the Resources/About menus
+│   ├── github-icon.svg
+│   ├── plot_with_dropdowns.html
+│   └── reveal_plot.html
+├── assets/
+│   ├── css/style.css        # site-wide styling
+│   ├── data/
+│   │   └── investigation_data.json
+│   ├── images/
+│   │   ├── hero.jpg
+│   │   └── timeline_us_election.png
+│   ├── js/
+│   │   ├── plot_selector.js
+│   │   └── story.js
+│   └── plots/               # PNG charts and interactive Plotly HTML figures
+├── index.md                 # investigation home page
+├── project.md               # project and methodology page
+└── team.md                  # team page
 ```
 
 ## How to edit
@@ -86,14 +101,13 @@ website/
 
 ## Deployment (GitHub Pages)
 
-Before publishing, set these in `_config.yml`:
+The deployed datastory is hosted in a separate repository:
 
-```yaml
-url: "https://ORGANISATION.github.io"
-baseurl: "/ada2026-ada-2026-project-group-36"
-```
+**https://wweber005.github.io/political-rudeness.io/**
 
-Locally, keep `baseurl: ""`.
+For the local preview in this repository, use:
+
+**http://127.0.0.1:4000/political-rudeness/**
 
 ## Troubleshooting
 

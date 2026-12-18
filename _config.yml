@@ -1,7 +1,7 @@
 title: Has Politics *Actually* Gotten Ruder?
 description: An investigative data journalism dossier by EPFL ADA Group 36 (Team FlagADA) analyzing how political discourse and hostility evolved across Reddit communities around the 2016 US presidential election (2014–2017).
-url: "https://wweber005.github.io"
-baseurl: "/political-rudeness.io"
+url: "https://username.github.io"
+baseurl: "/political-rudeness"
 markdown: kramdown
 exclude:
   - README.md

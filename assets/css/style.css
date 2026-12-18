@@ -1831,6 +1831,12 @@ a:hover {
   gap: 6px;
 }
 
+.legend-dash {
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
 .viz-swatch {
   width: 11px;
   height: 11px;
@@ -1999,6 +2005,22 @@ a:hover {
   font-size: 14.5px;
   line-height: 1.65;
   color: var(--archive-ink);
+}
+
+.insight-card-wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 30px;
+}
+
+.insight-card-wide h4 {
+  margin: 0;
+}
+
+.insight-card-wide p {
+  margin: 0;
 }
 
 .caution-note {
@@ -2494,6 +2516,24 @@ details.method[open] summary::after {
 .team-member-email {
   font-family: var(--font-mono);
   font-size: 12.5px;
+}
+
+.team-member-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;       
+}
+
+.team-member-github {
+  display: inline-flex;
+  align-items: center;
+  color: var(--archive-muted);
+  transition: color 0.15s;
+}
+
+.team-member-github:hover {
+  color: inherit;
 }
 
 /* ==========================================================================

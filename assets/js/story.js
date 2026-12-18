@@ -111,6 +111,29 @@
       window.addEventListener("resize", updateBar, { passive: true });
       updateBar();
     }
+
+    // Ouvre les menus au survol (souris uniquement), avec un court délai de fermeture
+    if (window.matchMedia("(hover: hover)").matches) {
+      document.querySelectorAll(".dropdown").forEach(function (dd) {
+        const toggle = dd.querySelector(".dropdown-toggle");
+        let closeTimer = null;
+
+        function isOpen() {
+          return toggle.getAttribute("aria-expanded") === "true";
+        }
+
+        dd.addEventListener("mouseenter", function () {
+          clearTimeout(closeTimer);
+          if (!isOpen()) toggle.click();
+        });
+
+        dd.addEventListener("mouseleave", function () {
+          closeTimer = setTimeout(function () {
+            if (isOpen()) toggle.click();
+          }, 200);
+        });
+      });
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -195,11 +218,11 @@
 
     const map = {
       ruder:
-        "Earlier you predicted political Reddit got <strong>ruder</strong> after the 2016 election. The archive partly vindicates that instinct—toxicity and tone dispersion spiked right after Election Day, and positive tone collapsed in spring 2017—yet the full story is subtler: inside established subreddits, baseline rudeness stayed surprisingly flat across 2016, and the lasting shift was a one-sided loss of positive posts rather than a runaway surge in insults.",
+        "Earlier you predicted political Reddit got <strong>ruder</strong> after the 2016 election. The archive partly vindicates that instinct: toxicity and tone dispersion spiked right after Election Day and positive tone collapsed in spring 2017. But the full story is subtler. Inside established subreddits, baseline rudeness stayed surprisingly flat across 2016 and the lasting shift was a one-sided loss of positive posts rather than a runaway surge in insults.",
       same:
         "Earlier you predicted political Reddit stayed <strong>about the same</strong>. Inside the 56 established subreddits, mean rudeness really did stay close to its 2014–2015 baseline across 2016 and early 2017! Yet underneath that stability, two real shifts occurred: a sharp post-election spike in dispersion and extreme tone, followed by a lasting drop in strongly positive posts (from 20.4% to 15.2%).",
       politer:
-        "Earlier you predicted political Reddit got <strong>more polite</strong>. Looking only at unadjusted 2016 averages, that would actually appear true! Yet Chapter 04 revealed the catch: the 2016 rudeness dip was Simpson’s paradox driven by calmer campaign subreddits diluting older meta-mockery hubs, and by spring 2017 overall sentiment had dropped into negative territory (−0.029).",
+        "Earlier you predicted political Reddit got <strong>more polite</strong>. Looking only at unadjusted 2016 averages, that would actually appear true! Yet Chapter 04 revealed the catch: the 2016 rudeness dip was Simpson’s paradox driven by calmer campaign subreddits diluting older meta-mockery hubs and by spring 2017 overall sentiment had dropped into negative territory (−0.029).",
     };
 
     if (map[guess]) {
@@ -1171,7 +1194,7 @@
                   "<strong>Hostility contrast:</strong> <em>Pro Trump</em> posts the highest classified rudeness (<strong>57.5%</strong>) and negative mean sentiment (<strong>−0.073</strong>), while <em>States</em> (<strong>36.6%</strong>) and <em>Pro Sanders</em> (<strong>39.2%</strong>, only <strong>3.0%</strong> negative links) sit at the calmest end.";
               } else if (view === "pronouns") {
                 readout.innerHTML =
-                  "<strong>Group framing:</strong> <em>Pro Sanders</em> leans strongly toward inclusive collective <strong>“we”</strong> language (<strong>28.9%</strong> vs. 18.1% “they”), whereas <em>Pro Trump</em> and <em>Pro Clinton</em> flip the ratio—referencing out-groups (<strong>“they”</strong>) more frequently than “we”.";
+                  "<strong>Group framing:</strong> <em>Pro Sanders</em> leans strongly toward inclusive collective <strong>“we”</strong> language (<strong>28.9%</strong> vs. 18.1% “they”), whereas <em>Pro Trump</em> and <em>Pro Clinton</em> flip the ratio (referencing out-groups (<strong>“they”</strong>) more frequently than “we”).";
               } else {
                 readout.innerHTML =
                   "<strong>Emotional intensity:</strong> <em>Pro Trump</em> leads in both anger words (<strong>31.5%</strong> of posts) and swear words (<strong>10.9%</strong>), more than four times the swearing rate of <em>Pro Sanders</em> (<strong>2.6%</strong>) and <em>States</em> (<strong>2.5%</strong>).";
@@ -1410,11 +1433,9 @@
           if (readout) {
             if (mode === "did") {
               readout.innerHTML =
-                "<strong>Aggregate DiD (Misleading Surface Trend):</strong> Rudeness score, rude post rate, and negative links sit far to the <em>left of zero</em> throughout 2016—making it look as if political Reddit turned markedly nicer during the campaign. Now click <strong>“2. Within 56 Established Subreddits”</strong> above to control for community turnover.";
-            } else {
+                "<strong>Aggregate DiD (Misleading Surface Trend):</strong> Rudeness score, rude post rate and negative links sit far to the <em>left of zero</em> throughout 2016, which makes it look as if political Reddit turned markedly nicer during the campaign. Now click <strong>“2. Within 56 Established Subreddits”</strong> above to control for community turnover.";            } else {
               readout.innerHTML =
-                "<strong>Within 56 Established Subreddits (Controlling for Turnover):</strong> Notice what happens to the top three rows—the 2016 rudeness drops collapse right onto zero (all <code>p &gt; 0.30</code>)! Meanwhile, in <strong>Later Post (purple)</strong>, the drop in <strong>VADER compound sentiment (−0.040, p = 0.006)</strong> and <strong>Positive extreme share (−4.4 pp, p &lt; 0.001)</strong> stays strongly significant inside established communities.";
-            }
+                "<strong>Aggregate DiD (Misleading Surface Trend):</strong> Rudeness score, rude post rate and negative links sit far to the <em>left of zero</em> throughout 2016, which makes it look as if political Reddit turned markedly nicer during the campaign. Now click <strong>“2. Within 56 Established Subreddits”</strong> above to control for community turnover.";            }
           }
         }
 
@@ -1657,7 +1678,7 @@
                 r.tar_neg_link_rate.toFixed(1) +
                 "% negative; n=" +
                 r.tar_n.toLocaleString() +
-                ") — a net incoming gap of <strong>" +
+                "). Net incoming gap: <strong>" +
                 (gapRude >= 0 ? "+" : "") +
                 gapRude.toFixed(1) +
                 " pp</strong>.";
@@ -1737,7 +1758,7 @@
           const notes = {
             "Pro Trump": {
               peak: "Peaks directly on Election Day (Nov 2016: 3.4× sent, 5.6× received).",
-              tone: "Highest outgoing rudeness (57.5%), swearing (10.9%), anger (31.5%), negative mean sentiment (−0.073), and highest incoming negative link rate (21.5%).",
+              tone: "Highest outgoing rudeness (57.5%), swearing (10.9%), anger (31.5%), negative mean sentiment (−0.073) and highest incoming negative link rate (21.5%).",
             },
             "Pro Clinton": {
               peak: "Outgoing peaks in primaries (2.4× in May 2016) then drops below baseline; incoming surges post-vote (4.6× in Feb 2017).",
@@ -1745,7 +1766,7 @@
             },
             "Pro Sanders": {
               peak: "Early, sustained breakout starting mid-2015 (6.2× sent in Mar 2016; 27.6× received in Jan 2016), staying above baseline in 2017.",
-              tone: "Most positive overall tone (+0.264), strongest collective “we” framing (28.9%), and lowest negative cross-linking (3.0% sent, 4.3% received).",
+              tone: "Most positive overall tone (+0.264), strongest collective “we” framing (28.9%) and lowest negative cross-linking (3.0% sent, 4.3% received).",
             },
             "Political Discussion (Left Leaning)": {
               peak: "Stable near its 2014–2015 baseline across the full cycle (max 1.6× sent in Aug 2016).",
